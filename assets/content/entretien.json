@@ -1,0 +1,851 @@
+{
+ "themes": [
+  {
+   "weekday": 1,
+   "emoji": "💛",
+   "title": "Gratitude",
+   "questions": [
+    {
+     "text": "Qu'est-ce que j'ai fait cette semaine qui t'a fait du bien ?",
+     "locked": false
+    },
+    {
+     "text": "Pour quoi aimerais-tu me remercier, que tu ne m'as jamais dit ?",
+     "locked": false
+    },
+    {
+     "text": "Quelle qualité chez moi t'aide le plus au quotidien ?",
+     "locked": false
+    },
+    {
+     "text": "Quel petit geste de moi te touche à chaque fois ?",
+     "locked": false
+    },
+    {
+     "text": "Qu'est-ce qui t'a rendu fier de nous récemment ?",
+     "locked": false
+    },
+    {
+     "text": "Quel moment de la semaine dernière veux-tu garder en mémoire ?",
+     "locked": false
+    },
+    {
+     "text": "Qu'est-ce que je fais mieux que personne ?",
+     "locked": false
+    },
+    {
+     "text": "Quand t'es-tu senti soutenu par moi pour la dernière fois ?",
+     "locked": false
+    },
+    {
+     "text": "Qu'est-ce que tu apprécies dans notre façon de vivre ensemble ?",
+     "locked": false
+    },
+    {
+     "text": "Quelle chose banale avec moi te rend heureux ?",
+     "locked": false
+    },
+    {
+     "text": "Qu'est-ce que j'ai changé en mieux dans ta vie ?",
+     "locked": false
+    },
+    {
+     "text": "Quel compliment aimerais-tu me faire aujourd'hui ?",
+     "locked": false
+    },
+    {
+     "text": "De quoi es-tu reconnaissant cette semaine, en dehors de nous ?",
+     "locked": false
+    },
+    {
+     "text": "Quel effort de ma part as-tu remarqué sans le dire ?",
+     "locked": false
+    },
+    {
+     "text": "Qu'est-ce qui fait de notre couple une équipe ?",
+     "locked": false
+    }
+   ]
+  },
+  {
+   "weekday": 2,
+   "emoji": "🧠",
+   "title": "Se connaître",
+   "questions": [
+    {
+     "text": "Qu'est-ce qui te stresse le plus en ce moment ?",
+     "locked": false
+    },
+    {
+     "text": "De quoi as-tu besoin quand tu passes une mauvaise journée ?",
+     "locked": false
+    },
+    {
+     "text": "Quelle peur gardes-tu souvent pour toi ?",
+     "locked": false
+    },
+    {
+     "text": "Qu'est-ce qui t'a fait changer d'avis sur quelque chose d'important ?",
+     "locked": false
+    },
+    {
+     "text": "De quoi es-tu le plus fier dans ta vie ?",
+     "locked": false
+    },
+    {
+     "text": "Quel est ton plus grand regret, et qu'en as-tu appris ?",
+     "locked": false
+    },
+    {
+     "text": "Comment te sens-tu aimé, le plus : par des mots, des gestes, du temps, des attentions ou de l'aide ?",
+     "locked": false
+    },
+    {
+     "text": "Qu'est-ce qui te met en colère, et comment veux-tu que je réagisse ?",
+     "locked": false
+    },
+    {
+     "text": "Qu'est-ce que tu aimerais que je comprenne mieux chez toi ?",
+     "locked": false
+    },
+    {
+     "text": "Quelle partie de toi montres-tu rarement ?",
+     "locked": false
+    },
+    {
+     "text": "Qu'est-ce qui te fait te sentir libre ?",
+     "locked": false
+    },
+    {
+     "text": "Quelle personne t'a le plus marqué dans ta vie, et pourquoi ?",
+     "locked": false
+    },
+    {
+     "text": "Qu'est-ce qui te rend vulnérable ?",
+     "locked": false
+    },
+    {
+     "text": "Qu'aimerais-tu changer chez toi, cette année ?",
+     "locked": false
+    },
+    {
+     "text": "Qu'est-ce qui compte vraiment pour toi, au fond ?",
+     "locked": false
+    }
+   ]
+  },
+  {
+   "weekday": 3,
+   "emoji": "😂",
+   "title": "Juste pour rire",
+   "questions": [
+    {
+     "text": "Si on était des personnages de dessin animé, lesquels serions-nous ?",
+     "locked": false
+    },
+    {
+     "text": "Quelle est ma manie la plus bizarre ?",
+     "locked": false
+    },
+    {
+     "text": "Quel métier ridicule m'irait parfaitement ?",
+     "locked": false
+    },
+    {
+     "text": "Si on gagnait au loto demain, quelle serait ta première folie ?",
+     "locked": false
+    },
+    {
+     "text": "Quel super-pouvoir inutile aimerais-tu avoir ?",
+     "locked": false
+    },
+    {
+     "text": "Imite ma tête quand je suis de mauvaise humeur. 😄",
+     "locked": false
+    },
+    {
+     "text": "Quelle chanson résume notre couple ?",
+     "locked": false
+    },
+    {
+     "text": "Quel est le pire cadeau que tu aies jamais reçu ?",
+     "locked": false
+    },
+    {
+     "text": "Si notre couple était un film, quel serait son titre ?",
+     "locked": false
+    },
+    {
+     "text": "Quel animal serais-tu, et quel animal serais-je ?",
+     "locked": false
+    },
+    {
+     "text": "Quelle est ta plus grosse honte d'adolescent ?",
+     "locked": false
+    },
+    {
+     "text": "Qui de nous deux survivrait le plus longtemps sur une île déserte ?",
+     "locked": false
+    },
+    {
+     "text": "Quel plat raté de l'un de nous restera dans l'histoire ?",
+     "locked": false
+    },
+    {
+     "text": "Si tu pouvais échanger nos vies une journée, que ferais-tu ?",
+     "locked": false
+    },
+    {
+     "text": "Quel surnom secret me donnes-tu dans ta tête ?",
+     "locked": false
+    }
+   ]
+  },
+  {
+   "weekday": 4,
+   "emoji": "🏠",
+   "title": "Notre quotidien",
+   "questions": [
+    {
+     "text": "Quelle tâche de la maison te pèse le plus en ce moment ?",
+     "locked": false
+    },
+    {
+     "text": "Qu'est-ce qui rendrait nos soirées plus agréables ?",
+     "locked": false
+    },
+    {
+     "text": "Comment s'est passée ta semaine, honnêtement, de 1 à 10 ?",
+     "locked": false
+    },
+    {
+     "text": "Qu'est-ce que je pourrais faire pour te simplifier la vie cette semaine ?",
+     "locked": false
+    },
+    {
+     "text": "As-tu assez de temps pour toi en ce moment ?",
+     "locked": false
+    },
+    {
+     "text": "Quelle habitude de couple aimerais-tu changer ?",
+     "locked": false
+    },
+    {
+     "text": "Est-ce que le partage des tâches te semble juste, en ce moment ?",
+     "locked": false
+    },
+    {
+     "text": "Qu'est-ce qu'on pourrait arrêter de faire, sans que ça manque à personne ?",
+     "locked": false
+    },
+    {
+     "text": "Quel moment de la journée préfères-tu passer avec moi ?",
+     "locked": false
+    },
+    {
+     "text": "Y a-t-il un sujet d'organisation qu'on repousse depuis trop longtemps ?",
+     "locked": false
+    },
+    {
+     "text": "Comment te sens-tu au travail, en ce moment ?",
+     "locked": false
+    },
+    {
+     "text": "Est-ce que nos écrans prennent trop de place ?",
+     "locked": false
+    },
+    {
+     "text": "Quel repas aimerais-tu qu'on cuisine ensemble ?",
+     "locked": false
+    },
+    {
+     "text": "De quoi aurais-tu besoin pour mieux dormir ?",
+     "locked": false
+    },
+    {
+     "text": "Qu'est-ce qui marche vraiment bien dans notre quotidien ?",
+     "locked": false
+    }
+   ]
+  },
+  {
+   "weekday": 5,
+   "emoji": "🔥",
+   "title": "Complicité",
+   "questions": [
+    {
+     "text": "Quel est le moment où tu m'as trouvé le plus attirant ?",
+     "locked": false
+    },
+    {
+     "text": "Quel geste tendre aimerais-tu recevoir plus souvent ?",
+     "locked": false
+    },
+    {
+     "text": "Qu'est-ce qui te fait craquer chez moi ?",
+     "locked": false
+    },
+    {
+     "text": "Qu'est-ce qui te met dans l'ambiance ?",
+     "locked": true
+    },
+    {
+     "text": "Quel est ton baiser préféré, de toute notre histoire ?",
+     "locked": false
+    },
+    {
+     "text": "Quel message aimerais-tu recevoir de moi en pleine journée ?",
+     "locked": false
+    },
+    {
+     "text": "Y a-t-il quelque chose que tu aimerais essayer avec moi ?",
+     "locked": true
+    },
+    {
+     "text": "Quelle tenue préfères-tu me voir porter ?",
+     "locked": false
+    },
+    {
+     "text": "Qu'est-ce qui te fait te sentir désiré ?",
+     "locked": false
+    },
+    {
+     "text": "Quel serait ton rendez-vous romantique idéal ?",
+     "locked": false
+    },
+    {
+     "text": "Qu'est-ce qui te freine parfois dans notre intimité ?",
+     "locked": true
+    },
+    {
+     "text": "Quelle partie de toi aimerais-tu que je complimente plus ?",
+     "locked": false
+    },
+    {
+     "text": "Quel souvenir à deux te donne encore des papillons ?",
+     "locked": false
+    },
+    {
+     "text": "Qu'est-ce qui rend nos moments intimes vraiment bons, pour toi ?",
+     "locked": true
+    },
+    {
+     "text": "Qu'est-ce qui t'a donné envie de moi, la toute première fois ?",
+     "locked": false
+    }
+   ]
+  },
+  {
+   "weekday": 6,
+   "emoji": "🌍",
+   "title": "Rêves et projets",
+   "questions": [
+    {
+     "text": "Quel pays aimerais-tu découvrir avec moi ?",
+     "locked": false
+    },
+    {
+     "text": "Où te vois-tu dans 10 ans ?",
+     "locked": false
+    },
+    {
+     "text": "Quel projet fou aimerais-tu qu'on réalise un jour ?",
+     "locked": false
+    },
+    {
+     "text": "Qu'aimerais-tu apprendre cette année ?",
+     "locked": false
+    },
+    {
+     "text": "À quoi ressemblerait notre maison idéale ?",
+     "locked": false
+    },
+    {
+     "text": "Quel week-end de rêve pourrait-on organiser cette année ?",
+     "locked": false
+    },
+    {
+     "text": "Quel rêve d'enfant n'as-tu pas encore réalisé ?",
+     "locked": false
+    },
+    {
+     "text": "Comment imagines-tu notre vie à la retraite ?",
+     "locked": false
+    },
+    {
+     "text": "Quelle expérience aimerais-tu vivre avant 50 ans ?",
+     "locked": false
+    },
+    {
+     "text": "Quel changement de vie te tente parfois ?",
+     "locked": false
+    },
+    {
+     "text": "Quelle tradition aimerais-tu qu'on crée ensemble ?",
+     "locked": false
+    },
+    {
+     "text": "Qu'aimerais-tu qu'on fasse pour les autres, ensemble ?",
+     "locked": false
+    },
+    {
+     "text": "Quel objectif aimerais-tu atteindre d'ici un an ?",
+     "locked": false
+    },
+    {
+     "text": "Si on avait une année sabbatique, qu'en ferait-on ?",
+     "locked": false
+    },
+    {
+     "text": "De quoi aimerais-tu qu'on se souvienne, quand on sera vieux ?",
+     "locked": false
+    }
+   ]
+  },
+  {
+   "weekday": 7,
+   "emoji": "🕰️",
+   "title": "Souvenirs",
+   "questions": [
+    {
+     "text": "Quel est ton premier souvenir de moi ?",
+     "locked": false
+    },
+    {
+     "text": "Quand as-tu su que tu étais amoureux ?",
+     "locked": false
+    },
+    {
+     "text": "Quel est notre plus beau voyage ?",
+     "locked": false
+    },
+    {
+     "text": "Quel moment difficile sommes-nous fiers d'avoir traversé ensemble ?",
+     "locked": false
+    },
+    {
+     "text": "Quelle soirée de nos débuts te revient en mémoire ?",
+     "locked": false
+    },
+    {
+     "text": "Quel est notre plus gros fou rire ?",
+     "locked": false
+    },
+    {
+     "text": "Quelle photo de nous préfères-tu, et pourquoi ?",
+     "locked": false
+    },
+    {
+     "text": "Quel cadeau de moi t'a le plus touché ?",
+     "locked": false
+    },
+    {
+     "text": "Quelle dispute nous fait rire aujourd'hui ?",
+     "locked": false
+    },
+    {
+     "text": "Quel est ton souvenir préféré de l'année dernière ?",
+     "locked": false
+    },
+    {
+     "text": "Qu'est-ce qui t'a surpris chez moi au début ?",
+     "locked": false
+    },
+    {
+     "text": "Quel lieu est rempli de souvenirs pour nous ?",
+     "locked": false
+    },
+    {
+     "text": "Quelle chanson te rappelle un moment avec moi ?",
+     "locked": false
+    },
+    {
+     "text": "Quel a été le plus beau jour de notre histoire ?",
+     "locked": false
+    },
+    {
+     "text": "Qu'est-ce qui a le plus changé entre nous depuis le début, en bien ?",
+     "locked": false
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "family": "Attentions",
+   "emoji": "💛",
+   "text": "Glisser un petit mot doux dans la poche, le sac ou la voiture de l'autre."
+  },
+  {
+   "family": "Attentions",
+   "emoji": "💛",
+   "text": "Envoyer un message gentil à un moment inattendu, chaque jour."
+  },
+  {
+   "family": "Attentions",
+   "emoji": "💛",
+   "text": "Préparer le petit-déjeuner de l'autre un matin de semaine."
+  },
+  {
+   "family": "Attentions",
+   "emoji": "💛",
+   "text": "Faire un compliment sincère par jour, jamais deux fois le même."
+  },
+  {
+   "family": "Attentions",
+   "emoji": "💛",
+   "text": "Offrir un petit cadeau à moins de 5 €, choisi avec soin."
+  },
+  {
+   "family": "Attentions",
+   "emoji": "💛",
+   "text": "Écrire une liste de 10 choses que tu aimes chez l'autre."
+  },
+  {
+   "family": "Attentions",
+   "emoji": "💛",
+   "text": "Remarquer un effort de l'autre et le lui dire."
+  },
+  {
+   "family": "Attentions",
+   "emoji": "💛",
+   "text": "Lui préparer une playlist de chansons qui vous ressemblent."
+  },
+  {
+   "family": "Attentions",
+   "emoji": "💛",
+   "text": "Le laisser choisir le film, le repas et la sortie de la semaine."
+  },
+  {
+   "family": "Attentions",
+   "emoji": "💛",
+   "text": "Lui écrire une vraie lettre, sur papier."
+  },
+  {
+   "family": "Attentions",
+   "emoji": "💛",
+   "text": "Prendre des nouvelles d'une chose qui compte pour l'autre (un rendez-vous, un projet, un souci)."
+  },
+  {
+   "family": "Attentions",
+   "emoji": "💛",
+   "text": "Prendre l'autre en photo à son insu, dans un moment où il est beau."
+  },
+  {
+   "family": "Attentions",
+   "emoji": "💛",
+   "text": "Dire « je t'aime » d'une façon nouvelle chaque jour."
+  },
+  {
+   "family": "Nouveauté",
+   "emoji": "🎈",
+   "text": "Tester un restaurant d'une cuisine que vous ne connaissez pas."
+  },
+  {
+   "family": "Nouveauté",
+   "emoji": "🎈",
+   "text": "Faire une balade dans un quartier ou un village jamais visité."
+  },
+  {
+   "family": "Nouveauté",
+   "emoji": "🎈",
+   "text": "Cuisiner ensemble une recette que vous n'avez jamais faite."
+  },
+  {
+   "family": "Nouveauté",
+   "emoji": "🎈",
+   "text": "Essayer une activité nouvelle : escalade, poterie, danse, karaoké."
+  },
+  {
+   "family": "Nouveauté",
+   "emoji": "🎈",
+   "text": "Regarder le lever ou le coucher du soleil ensemble."
+  },
+  {
+   "family": "Nouveauté",
+   "emoji": "🎈",
+   "text": "Faire un pique-nique, même dans le salon."
+  },
+  {
+   "family": "Nouveauté",
+   "emoji": "🎈",
+   "text": "Jouer à un jeu de société que vous ne connaissez pas."
+  },
+  {
+   "family": "Nouveauté",
+   "emoji": "🎈",
+   "text": "Passer une soirée complète sans écrans."
+  },
+  {
+   "family": "Nouveauté",
+   "emoji": "🎈",
+   "text": "Organiser un rendez-vous surprise pour l'autre."
+  },
+  {
+   "family": "Nouveauté",
+   "emoji": "🎈",
+   "text": "Aller voir un spectacle, un concert ou une expo."
+  },
+  {
+   "family": "Nouveauté",
+   "emoji": "🎈",
+   "text": "Faire une micro-aventure : une nuit sous la tente, un aller-retour en train."
+  },
+  {
+   "family": "Nouveauté",
+   "emoji": "🎈",
+   "text": "Échanger vos rôles habituels pour une journée (cuisine, courses, réveil)."
+  },
+  {
+   "family": "Nouveauté",
+   "emoji": "🎈",
+   "text": "Apprendre ensemble 10 mots d'une nouvelle langue, pour un futur voyage."
+  },
+  {
+   "family": "Tendresse",
+   "emoji": "🤗",
+   "text": "Un câlin de 20 secondes chaque jour."
+  },
+  {
+   "family": "Tendresse",
+   "emoji": "🤗",
+   "text": "Se tenir la main à chaque sortie de la semaine."
+  },
+  {
+   "family": "Tendresse",
+   "emoji": "🤗",
+   "text": "Un massage de 10 minutes chacun."
+  },
+  {
+   "family": "Tendresse",
+   "emoji": "🤗",
+   "text": "S'endormir sans téléphone, en se parlant."
+  },
+  {
+   "family": "Tendresse",
+   "emoji": "🤗",
+   "text": "Un baiser de 6 secondes en partant et en rentrant."
+  },
+  {
+   "family": "Tendresse",
+   "emoji": "🤗",
+   "text": "Se regarder dans les yeux 2 minutes sans parler (rires autorisés 😄)."
+  },
+  {
+   "family": "Tendresse",
+   "emoji": "🤗",
+   "text": "Prendre un bain ou une douche à deux."
+  },
+  {
+   "family": "Tendresse",
+   "emoji": "🤗",
+   "text": "Danser ensemble sur une chanson, dans la cuisine."
+  },
+  {
+   "family": "Tendresse",
+   "emoji": "🤗",
+   "text": "Se dire bonne nuit avec un compliment."
+  },
+  {
+   "family": "Tendresse",
+   "emoji": "🤗",
+   "text": "Passer une soirée sous un plaid, à se raconter des souvenirs."
+  },
+  {
+   "family": "Tendresse",
+   "emoji": "🤗",
+   "text": "Se faire un petit geste tendre en public."
+  },
+  {
+   "family": "Tendresse",
+   "emoji": "🤗",
+   "text": "Dormir enlacés une nuit entière (ou au moins essayer)."
+  },
+  {
+   "family": "Tendresse",
+   "emoji": "🤗",
+   "text": "Écrire ensemble la liste de vos 10 meilleurs moments à deux."
+  },
+  {
+   "family": "Équipe",
+   "emoji": "🏠",
+   "text": "Prendre en charge une tâche de l'autre, entièrement, toute la semaine."
+  },
+  {
+   "family": "Équipe",
+   "emoji": "🏠",
+   "text": "Faire ensemble le planning de la semaine, le dimanche soir."
+  },
+  {
+   "family": "Équipe",
+   "emoji": "🏠",
+   "text": "Ranger ensemble un coin de la maison qui vous agace depuis longtemps."
+  },
+  {
+   "family": "Équipe",
+   "emoji": "🏠",
+   "text": "Offrir à l'autre une matinée de repos complète."
+  },
+  {
+   "family": "Équipe",
+   "emoji": "🏠",
+   "text": "Faire le point sur le budget, sans reproche."
+  },
+  {
+   "family": "Équipe",
+   "emoji": "🏠",
+   "text": "Préparer ensemble les repas de la semaine."
+  },
+  {
+   "family": "Équipe",
+   "emoji": "🏠",
+   "text": "Dire « merci » pour chaque tâche faite par l'autre."
+  },
+  {
+   "family": "Équipe",
+   "emoji": "🏠",
+   "text": "Choisir ensemble une habitude à arrêter (téléphone à table, ménage le dimanche…)."
+  },
+  {
+   "family": "Équipe",
+   "emoji": "🏠",
+   "text": "Aider l'autre à avancer sur un projet personnel."
+  },
+  {
+   "family": "Équipe",
+   "emoji": "🏠",
+   "text": "Faire l'inventaire des tâches de la maison et les répartir à nouveau."
+  },
+  {
+   "family": "Équipe",
+   "emoji": "🏠",
+   "text": "Rendre service ensemble à quelqu'un (voisin, ami, famille)."
+  },
+  {
+   "family": "Équipe",
+   "emoji": "🏠",
+   "text": "Planifier vos prochaines vacances ensemble."
+  },
+  {
+   "family": "Équipe",
+   "emoji": "🏠",
+   "text": "Écrire ensemble les 3 règles d'or de votre couple."
+  }
+ ],
+ "meetings": [
+  {
+   "family": "Pour se parler",
+   "emoji": "🗣️",
+   "title": "La météo de la semaine",
+   "text": "chacun raconte sa semaine en 3 météos (le meilleur moment, le pire, le plus surprenant)."
+  },
+  {
+   "family": "Pour se parler",
+   "emoji": "🗣️",
+   "title": "Les 3 questions",
+   "text": "l'appli tire 3 questions au hasard dans la banque, et vous y répondez à voix haute."
+  },
+  {
+   "family": "Pour se parler",
+   "emoji": "🗣️",
+   "title": "Le point du mois",
+   "text": "ce qui va, ce qui manque, ce qu'on essaie le mois prochain."
+  },
+  {
+   "family": "Pour se parler",
+   "emoji": "🗣️",
+   "title": "J'aimerais que…",
+   "text": "chacun formule une demande concrète pour la semaine qui vient."
+  },
+  {
+   "family": "Pour se parler",
+   "emoji": "🗣️",
+   "title": "Je parle, tu reformules",
+   "text": "chacun parle 5 minutes d'un sujet qui lui tient à cœur, l'autre résume ce qu'il a compris."
+  },
+  {
+   "family": "Pour se parler",
+   "emoji": "🗣️",
+   "title": "Le bocal à souvenirs",
+   "text": "chacun raconte un souvenir de couple que l'autre a peut-être oublié."
+  },
+  {
+   "family": "Pour jouer",
+   "emoji": "🎲",
+   "title": "Devine",
+   "text": "chacun répond à 5 questions à la place de l'autre, puis on compare."
+  },
+  {
+   "family": "Pour jouer",
+   "emoji": "🎲",
+   "title": "Le portrait chinois",
+   "text": "« Si j'étais une saison, une ville, un plat… »"
+  },
+  {
+   "family": "Pour jouer",
+   "emoji": "🎲",
+   "title": "Les deux vérités et un mensonge",
+   "text": "chacun raconte 3 anecdotes, l'autre devine la fausse."
+  },
+  {
+   "family": "Pour jouer",
+   "emoji": "🎲",
+   "title": "Le quiz de notre histoire",
+   "text": "l'appli pose 10 questions sur votre couple (première date, premier voyage…)."
+  },
+  {
+   "family": "Pour jouer",
+   "emoji": "🎲",
+   "title": "Le dessin à l'aveugle",
+   "text": "chacun dessine l'autre sans regarder la feuille. Fous rires garantis. 😄"
+  },
+  {
+   "family": "Pour se rapprocher",
+   "emoji": "💞",
+   "title": "Les 36 questions",
+   "text": "12 questions de plus en plus intimes, pour se redécouvrir."
+  },
+  {
+   "family": "Pour se rapprocher",
+   "emoji": "💞",
+   "title": "La lettre",
+   "text": "chacun écrit 10 minutes à l'autre, puis vous échangez."
+  },
+  {
+   "family": "Pour se rapprocher",
+   "emoji": "💞",
+   "title": "Le massage",
+   "text": "10 minutes chacun, musique douce."
+  },
+  {
+   "family": "Pour se rapprocher",
+   "emoji": "💞",
+   "title": "La boîte à rêves",
+   "text": "chacun écrit un rêve sur un papier, on le tire au sort et on en parle."
+  },
+  {
+   "family": "Pour se rapprocher",
+   "emoji": "💞",
+   "title": "Le tableau de nos envies",
+   "text": "choisir ensemble 3 choses à faire avant la fin de la saison."
+  },
+  {
+   "family": "Pour les semaines difficiles",
+   "emoji": "🌙",
+   "title": "La pause douceur",
+   "text": "pas de sujet sérieux, juste un moment calme à deux (tisane, plaid, musique)."
+  },
+  {
+   "family": "Pour les semaines difficiles",
+   "emoji": "🌙",
+   "title": "Le soutien",
+   "text": "celui qui va mal dit ce qui l'aiderait, l'autre écoute et ne donne pas de conseils, sauf si on lui en demande."
+  },
+  {
+   "family": "Pour les semaines difficiles",
+   "emoji": "🌙",
+   "title": "La réparation",
+   "text": "après une dispute, chacun dit ce qu'il a ressenti et ce qu'il regrette, sans revenir sur le fond."
+  }
+ ]
+}

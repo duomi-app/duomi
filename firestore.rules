@@ -1,0 +1,69 @@
+rules_version = '2';
+
+// Règles de sécurité de Duomi.
+// À copier dans la console Firebase : Firestore Database → Règles → Publier.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isMember(c) {
+      return signedIn()
+        && request.auth.uid in get(/databases/$(database)/documents/couples/$(c)).data.members;
+    }
+
+    // Le couple : seuls ses deux membres peuvent le lire.
+    match /couples/{c} {
+      allow read: if signedIn() && request.auth.uid in resource.data.members;
+
+      // Celui qui invite crée le couple, seul.
+      allow create: if signedIn()
+        && request.resource.data.members == [request.auth.uid]
+        && request.resource.data.createdBy == request.auth.uid;
+
+      allow update: if signedIn() && (
+        // Un membre modifie le couple (programme, défis faits…) sans toucher à la liste des membres.
+        (request.auth.uid in resource.data.members
+          && request.resource.data.members == resource.data.members
+          && request.resource.data.createdBy == resource.data.createdBy)
+        ||
+        // Le partenaire rejoint avec le code : une seule fois, dans les 7 jours, et il ne peut
+        // modifier que la liste des membres et les prénoms.
+        (resource.data.members.size() == 1
+          && !(request.auth.uid in resource.data.members)
+          && request.resource.data.members == resource.data.members.concat([request.auth.uid])
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['members', 'profiles'])
+          && request.time < resource.data.createdAt + duration.value(7, 'd'))
+      );
+
+      allow delete: if false;
+
+      // « A répondu », météo : visibles par les deux, chacun n'écrit que les siens.
+      match /open/{id} {
+        allow read: if isMember(c);
+        allow create, update: if isMember(c)
+          && request.resource.data.uid == request.auth.uid
+          && id.matches(request.auth.uid + '__.*');
+        allow delete: if false;
+      }
+
+      // Réponses, thermomètre, résumé du questionnaire : chacun écrit les siennes,
+      // et ne peut lire celles de l'autre QUE s'il a déjà répondu lui-même.
+      match /private/{item}/by/{u} {
+        allow create, update: if isMember(c) && request.auth.uid == u;
+        allow read: if isMember(c) && (
+          request.auth.uid == u
+          || exists(/databases/$(database)/documents/couples/$(c)/private/$(item)/by/$(request.auth.uid))
+        );
+        allow delete: if false;
+      }
+    }
+
+    // Tout le reste est fermé.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
