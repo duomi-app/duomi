@@ -1,0 +1,264 @@
+{
+ "domains": [
+  {
+   "id": "A",
+   "emoji": "💛",
+   "title": "Se sentir aimé et valorisé",
+   "items": [
+    {
+     "id": "A1",
+     "text": "Je me sens aimé par mon partenaire.",
+     "reversed": false
+    },
+    {
+     "id": "A2",
+     "text": "Mon partenaire me fait des compliments ou me dit des mots doux.",
+     "reversed": false
+    },
+    {
+     "id": "A3",
+     "text": "J'ai l'impression d'être devenu invisible à ses yeux.",
+     "reversed": true
+    },
+    {
+     "id": "A4",
+     "text": "Je sens que mon partenaire est fier de moi.",
+     "reversed": false
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "emoji": "🙈",
+   "title": "Se sentir rejeté ou mis de côté",
+   "items": [
+    {
+     "id": "B1",
+     "text": "Quand je m'approche (câlin, geste tendre), je sens que ça dérange.",
+     "reversed": true
+    },
+    {
+     "id": "B2",
+     "text": "J'ai l'impression de passer après tout le reste : enfants, travail, téléphone.",
+     "reversed": true
+    },
+    {
+     "id": "B3",
+     "text": "Mon partenaire cherche ma présence, il a envie d'être avec moi.",
+     "reversed": false
+    },
+    {
+     "id": "B4",
+     "text": "J'ai arrêté de faire le premier pas, par peur d'être repoussé.",
+     "reversed": true
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "emoji": "🧠",
+   "title": "Charge mentale et partage des tâches",
+   "items": [
+    {
+     "id": "C1",
+     "text": "C'est moi qui pense à presque tout à la maison : rendez-vous, courses, organisation.",
+     "reversed": true
+    },
+    {
+     "id": "C2",
+     "text": "Je me sens débordé par tout ce que j'ai à gérer.",
+     "reversed": true
+    },
+    {
+     "id": "C3",
+     "text": "Le partage des tâches entre nous me semble juste.",
+     "reversed": false
+    },
+    {
+     "id": "C4",
+     "text": "Je dois souvent demander de l'aide, au lieu qu'on me la propose.",
+     "reversed": true
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "emoji": "👶",
+   "title": "Temps à deux et place des enfants",
+   "items": [
+    {
+     "id": "D1",
+     "text": "On n'a presque plus de moments à deux, sans enfants ni écrans.",
+     "reversed": true
+    },
+    {
+     "id": "D2",
+     "text": "Depuis les enfants, notre couple passe toujours en dernier.",
+     "reversed": true
+    },
+    {
+     "id": "D3",
+     "text": "On prend encore le temps de faire des choses juste tous les deux.",
+     "reversed": false
+    },
+    {
+     "id": "D4",
+     "text": "Quand on est enfin seuls, on ne sait plus trop quoi se dire.",
+     "reversed": true
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "emoji": "🔋",
+   "title": "Fatigue, énergie et envie",
+   "items": [
+    {
+     "id": "E1",
+     "text": "Le soir, je n'ai plus d'énergie pour notre couple.",
+     "reversed": true
+    },
+    {
+     "id": "E2",
+     "text": "Le peu de temps libre qu'il me reste, j'ai surtout besoin d'être seul.",
+     "reversed": true
+    },
+    {
+     "id": "E3",
+     "text": "En ce moment, je me sens en forme et disponible.",
+     "reversed": false
+    },
+    {
+     "id": "E4",
+     "text": "Je me sens fatigué ou triste presque tous les jours.",
+     "reversed": true
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "emoji": "💬",
+   "title": "Communication et écoute",
+   "items": [
+    {
+     "id": "F1",
+     "text": "Je me sens écouté quand je parle de ce que je ressens.",
+     "reversed": false
+    },
+    {
+     "id": "F2",
+     "text": "J'évite certains sujets pour ne pas créer de dispute.",
+     "reversed": true
+    },
+    {
+     "id": "F3",
+     "text": "On se parle d'autre chose que de l'organisation : enfants, courses, factures.",
+     "reversed": false
+    },
+    {
+     "id": "F4",
+     "text": "J'ai des choses importantes à dire que je n'ai jamais dites.",
+     "reversed": true
+    }
+   ]
+  },
+  {
+   "id": "G",
+   "emoji": "🔥",
+   "title": "Conflits, rancunes et confiance",
+   "items": [
+    {
+     "id": "G1",
+     "text": "Nos disputes finissent mal, ou ne finissent jamais vraiment.",
+     "reversed": true
+    },
+    {
+     "id": "G2",
+     "text": "J'en veux encore à mon partenaire pour des choses passées.",
+     "reversed": true
+    },
+    {
+     "id": "G3",
+     "text": "Après une dispute, on arrive à se réconcilier.",
+     "reversed": false
+    },
+    {
+     "id": "G4",
+     "text": "J'ai confiance en mon partenaire.",
+     "reversed": false
+    }
+   ]
+  },
+  {
+   "id": "H",
+   "emoji": "💋",
+   "title": "Désir, tendresse et intimité",
+   "items": [
+    {
+     "id": "H1",
+     "text": "Notre vie intime me manque.",
+     "reversed": true
+    },
+    {
+     "id": "H2",
+     "text": "Je me sens désiré par mon partenaire.",
+     "reversed": false
+    },
+    {
+     "id": "H3",
+     "text": "L'intimité est devenue une obligation ou une source de tension entre nous.",
+     "reversed": true
+    },
+    {
+     "id": "H4",
+     "text": "Les gestes tendres (câlins, bisous, se tenir la main) sont fréquents entre nous.",
+     "reversed": false
+    }
+   ]
+  }
+ ],
+ "safety": [
+  {
+   "id": "S1",
+   "text": "Il m'arrive d'avoir peur de mon partenaire.",
+   "level": "red",
+   "kind": "Parcours violence",
+   "condition": null
+  },
+  {
+   "id": "S2",
+   "text": "Mon partenaire m'a déjà frappé, poussé, bousculé ou menacé.",
+   "level": "red",
+   "kind": "Parcours violence",
+   "condition": null
+  },
+  {
+   "id": "S3",
+   "text": "Mon partenaire contrôle mon téléphone, mon argent ou les personnes que je vois.",
+   "level": "red",
+   "kind": "Parcours violence",
+   "condition": null
+  },
+  {
+   "id": "S4",
+   "text": "Je me sens souvent rabaissé ou humilié par mon partenaire.",
+   "level": "orange",
+   "kind": "Vigilance",
+   "condition": null
+  },
+  {
+   "id": "S5",
+   "text": "Il m'arrive de penser que la vie ne vaut plus la peine, ou de vouloir me faire du mal.",
+   "level": "red",
+   "kind": "Aide immédiate",
+   "condition": null
+  },
+  {
+   "id": "S6",
+   "text": "Depuis la naissance, je me sens très mal, angoissé ou sans aucune envie.",
+   "level": "orange",
+   "kind": "Vigilance santé",
+   "condition": "babyUnder1"
+  }
+ ]
+}

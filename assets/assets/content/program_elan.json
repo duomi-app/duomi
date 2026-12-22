@@ -1,0 +1,485 @@
+{
+ "id": "elan",
+ "title": "Retrouver l'élan",
+ "emoji": "🔥",
+ "durationWeeks": 16,
+ "months": [
+  {
+   "number": 1,
+   "emoji": "👀",
+   "title": "Se regarder à nouveau",
+   "objective": ""
+  },
+  {
+   "number": 2,
+   "emoji": "🔍",
+   "title": "Comprendre l'éloignement",
+   "objective": "maintenant qu'un peu de chaleur est revenue, comprendre ce qui vous a éloignés. Chaque semaine, vous répondez à 4 questions, les jours de votre choix."
+  },
+  {
+   "number": 3,
+   "emoji": "🔥",
+   "title": "Raviver",
+   "objective": "sortir de la routine, retrouver le jeu, la tendresse et le désir, sans aucune pression. Chaque semaine, 4 questions, les jours de votre choix."
+  },
+  {
+   "number": 4,
+   "emoji": "🌳",
+   "title": "Faire durer",
+   "objective": "transformer ce que vous avez retrouvé en habitudes qui tiennent dans le temps. Chaque semaine, 3 questions, les jours de votre choix."
+  }
+ ],
+ "weeks": [
+  {
+   "number": 1,
+   "month": 1,
+   "emoji": "🌤️",
+   "title": "Rallumer la lumière",
+   "objective": "se remettre à se remarquer, avec des questions simples et positives. Pas de bilan, pas de reproches.",
+   "days": [
+    {
+     "day": 1,
+     "question": "Quel est ton souvenir préféré de nous deux ?",
+     "bonus": "Qu'est-ce qui t'avait plu chez moi au tout début ?",
+     "smallChallenge": "Dire « bonjour » et « bonne nuit » en regardant l'autre dans les yeux."
+    },
+    {
+     "day": 2,
+     "question": "Qu'est-ce que je fais, au quotidien, qui te fait plaisir sans que je le sache ?",
+     "bonus": "Quel petit geste de ma part te manque ?",
+     "smallChallenge": "Faire un compliment sincère, sur autre chose que le physique."
+    },
+    {
+     "day": 3,
+     "question": "Comment s'est passée ta journée, vraiment ?",
+     "bonus": "Qu'est-ce qui t'a pris de l'énergie aujourd'hui ?",
+     "smallChallenge": "10 minutes de conversation sans téléphone, après le dîner."
+    },
+    {
+     "day": 4,
+     "question": "Quelle qualité admires-tu chez moi, même si tu ne me le dis plus ?",
+     "bonus": "Quand l'as-tu remarquée pour la dernière fois ?",
+     "smallChallenge": "Envoyer un message gentil dans la journée, sans raison."
+    },
+    {
+     "day": 5,
+     "question": "Quelle chanson te fait penser à nous ? 🎵",
+     "bonus": "Quel moment de notre histoire aimerais-tu revivre ?",
+     "smallChallenge": "Écouter cette chanson ensemble."
+    },
+    {
+     "day": 6,
+     "question": "Qu'est-ce qui te ferait plaisir ce week-end, même tout petit ?",
+     "bonus": "Qu'est-ce qu'on ne fait plus et qui te manque ?",
+     "smallChallenge": "Faire ce petit plaisir à l'autre."
+    },
+    {
+     "day": 7,
+     "question": "Qu'as-tu remarqué de nouveau chez moi cette semaine ?",
+     "bonus": "Quel moment de la semaine t'a fait du bien ?",
+     "smallChallenge": "Un câlin de 20 secondes, en comptant dans ta tête."
+    }
+   ],
+   "bigChallenge": "un repas ou un café à deux, sans écran, sans parler des enfants, du travail ou des tâches. Si vous séchez, l'application propose des questions pour relancer la conversation. 😉",
+   "meeting": {
+    "title": "notre album",
+    "steps": [
+     "Ressortez ensemble trois photos de votre histoire.",
+     "Chacun raconte ce qu'il ressentait à ce moment-là.",
+     "Chacun dit ce qu'il aimerait retrouver de cette période."
+    ]
+   }
+  },
+  {
+   "number": 2,
+   "month": 1,
+   "emoji": "💌",
+   "title": "Les petites attentions",
+   "objective": "découvrir ce qui fait vraiment plaisir à l'autre, et le faire.",
+   "days": [
+    {
+     "day": 8,
+     "question": "Qu'est-ce qui te fait le plus te sentir aimé : des mots, des gestes, du temps, des services, des cadeaux ?",
+     "bonus": "Et toi, comment montres-tu ton amour, d'habitude ?",
+     "smallChallenge": "Montrer de l'affection à l'autre de la façon qu'il préfère."
+    },
+    {
+     "day": 9,
+     "question": "Quelle attention de ma part t'a le plus touché, depuis qu'on se connaît ?",
+     "bonus": "Pourquoi celle-là ?",
+     "smallChallenge": "Refaire une version de cette attention."
+    },
+    {
+     "day": 10,
+     "question": "Quand te sens-tu invisible à mes yeux ?",
+     "bonus": "Que pourrais-je faire, à ces moments-là ?",
+     "smallChallenge": "Remercier l'autre pour une chose qu'il fait sans qu'on le remarque."
+    },
+    {
+     "day": 11,
+     "question": "Quel est ton petit plaisir de tous les jours ?",
+     "bonus": "Quand en as-tu profité pour la dernière fois ?",
+     "smallChallenge": "Offrir ce petit plaisir à l'autre."
+    },
+    {
+     "day": 12,
+     "question": "Qu'est-ce que tu aimerais entendre plus souvent ?",
+     "bonus": "Et qu'est-ce que tu aimerais ne plus entendre ?",
+     "smallChallenge": "Dire à l'autre la phrase qu'il aimerait entendre."
+    },
+    {
+     "day": 13,
+     "question": "Quelle tâche te ferait du bien si je la prenais en charge cette semaine ?",
+     "bonus": "Laquelle fais-tu sans que je m'en rende compte ?",
+     "smallChallenge": "Faire cette tâche à la place de l'autre."
+    },
+    {
+     "day": 14,
+     "question": "Quelle attention de cette semaine t'a fait le plus de bien ?",
+     "bonus": "Qu'as-tu ressenti en faisant plaisir à l'autre ?",
+     "smallChallenge": "Laisser un petit mot caché quelque part pour l'autre."
+    }
+   ],
+   "bigChallenge": "la semaine des attentions. Chaque jour, chacun fait une attention dans le « langage » préféré de l'autre, sans le prévenir. Le dimanche, chacun essaie de deviner toutes les attentions reçues ! 🕵️",
+   "meeting": {
+    "title": "notre mode d'emploi",
+    "steps": [
+     "Chacun écrit les trois choses qui le font se sentir aimé.",
+     "Chacun écrit les trois choses qui le font se sentir éloigné de l'autre.",
+     "Vous échangez vos listes, et l'application les garde dans votre « mode d'emploi du couple », à relire quand ça ne va pas."
+    ]
+   }
+  },
+  {
+   "number": 3,
+   "month": 1,
+   "emoji": "⏰",
+   "title": "Reprendre du temps à deux",
+   "objective": "retrouver une vraie place pour le couple dans l'agenda, même petite.",
+   "days": [
+    {
+     "day": 15,
+     "question": "Combien de temps passons-nous vraiment seuls tous les deux, dans une semaine ?",
+     "bonus": "Comment ce temps a-t-il changé depuis nos débuts ?",
+     "smallChallenge": "Noter ce soir le temps passé à deux, sans écran."
+    },
+    {
+     "day": 16,
+     "question": "Qu'est-ce qui nous vole le plus de temps à deux : le travail, les écrans, les enfants, la fatigue ?",
+     "bonus": "Qu'est-ce qu'on pourrait lâcher pour en gagner un peu ?",
+     "smallChallenge": "Une soirée sans série ni réseaux sociaux. 📵"
+    },
+    {
+     "day": 17,
+     "question": "Quel est ton moment de la journée préféré pour être avec moi ?",
+     "bonus": "Qu'aimerais-tu qu'on y fasse ?",
+     "smallChallenge": "Prendre 10 minutes ensemble à ce moment-là."
+    },
+    {
+     "day": 18,
+     "question": "Quelle activité faisions-nous avant et que nous avons abandonnée ?",
+     "bonus": "Pourquoi l'avons-nous arrêtée ?",
+     "smallChallenge": "Prévoir de la refaire, avec une date."
+    },
+    {
+     "day": 19,
+     "question": "Quelle nouvelle activité aimerais-tu essayer avec moi ?",
+     "bonus": "Laquelle te fait un peu peur, mais te tente ?",
+     "smallChallenge": "Choisir ensemble la prochaine activité à tester."
+    },
+    {
+     "day": 20,
+     "question": "Qu'est-ce qui te donne envie de rentrer à la maison le soir ?",
+     "bonus": "Qu'est-ce qui pourrait te donner encore plus envie ?",
+     "smallChallenge": "Accueillir l'autre avec un vrai bonjour quand il rentre."
+    },
+    {
+     "day": 21,
+     "question": "Qu'as-tu préféré dans nos moments à deux cette semaine ?",
+     "bonus": "Quel moment voudrais-tu garder chaque semaine ?",
+     "smallChallenge": "Bloquer ce moment dans l'agenda des quatre prochaines semaines."
+    }
+   ],
+   "bigChallenge": "le rendez-vous fixe. Choisissez un créneau d'au moins une heure, chaque semaine, rien qu'à vous deux. Cette semaine, c'est le premier.",
+   "meeting": {
+    "title": "notre agenda",
+    "steps": [
+     "Regardez ensemble votre semaine type.",
+     "Repérez deux moments à transformer en temps à deux : un café du matin, une balade, un coucher en même temps…",
+     "Notez-les comme de vrais rendez-vous, au même titre que le travail."
+    ]
+   }
+  },
+  {
+   "number": 4,
+   "month": 1,
+   "emoji": "😂",
+   "title": "Rire ensemble",
+   "objective": "retrouver la légèreté et la complicité. Un couple qui rit ensemble se sent plus proche.",
+   "days": [
+    {
+     "day": 22,
+     "question": "Quel est notre plus grand fou rire ?",
+     "bonus": "Qu'est-ce qui nous faisait rire au début ?",
+     "smallChallenge": "Raconter ce fou rire à voix haute."
+    },
+    {
+     "day": 23,
+     "question": "Quel est ton surnom préféré pour moi, et pourquoi ?",
+     "bonus": "En aurais-tu un nouveau à proposer ? 😄",
+     "smallChallenge": "Utiliser ce surnom toute la journée."
+    },
+    {
+     "day": 24,
+     "question": "Quel est le film ou la série qui nous fait rire tous les deux ?",
+     "bonus": "Quelle réplique connais-tu par cœur ?",
+     "smallChallenge": "Envoyer à l'autre une vidéo ou un mème drôle."
+    },
+    {
+     "day": 25,
+     "question": "Quel jeu aimais-tu quand tu étais enfant ?",
+     "bonus": "Lequel pourrait-on faire ensemble ?",
+     "smallChallenge": "Jouer à un jeu, même 10 minutes. 🎲"
+    },
+    {
+     "day": 26,
+     "question": "Quelle est la chose la plus folle qu'on ait faite ensemble ?",
+     "bonus": "Quelle folie aimerais-tu qu'on fasse ?",
+     "smallChallenge": "Faire une petite chose inhabituelle ensemble."
+    },
+    {
+     "day": 27,
+     "question": "Qu'est-ce que j'ai de drôle, selon toi ?",
+     "bonus": "Et quel est ton propre côté drôle ?",
+     "smallChallenge": "Imiter l'autre, avec tendresse."
+    },
+    {
+     "day": 28,
+     "question": "Qu'est-ce qui a changé entre nous depuis 4 semaines ?",
+     "bonus": "Quel moment de ce mois voudrais-tu garder ?",
+     "smallChallenge": "Écrire un petit mot à l'autre, à relire dans 3 mois. 💌"
+    }
+   ],
+   "bigChallenge": "une soirée jeux. Jeux de société, quiz, karaoké, blind test… Le perdant offre un petit-déjeuner au lit au gagnant. 🥐",
+   "meeting": {
+    "title": "le bilan du premier mois",
+    "steps": [
+     "Chacun remplit le 🌡️ thermomètre du couple, en secret.",
+     "L'application affiche vos résultats, comparés à ceux du début.",
+     "Chacun dit ce qui l'a le plus touché ce mois-ci.",
+     "Vous choisissez les deux rituels à garder : le rendez-vous fixe, le câlin de 20 secondes, la soirée sans écran…"
+    ]
+   }
+  },
+  {
+   "number": 5,
+   "month": 2,
+   "emoji": "🛤️",
+   "title": "Le chemin parcouru",
+   "questions": [
+    "À quel moment as-tu commencé à sentir qu'on s'éloignait ?",
+    "Qu'est-ce qui se passait dans nos vies à ce moment-là : travail, enfants, déménagement, soucis ?",
+    "Qu'est-ce qu'on a arrêté de faire, sans vraiment le décider ?",
+    "Qu'est-ce qui, malgré tout, ne s'est jamais arrêté entre nous ?"
+   ],
+   "bonus": "quelle période de notre couple as-tu préférée, et pourquoi ?",
+   "bigChallenge": "dessiner ensemble la frise de votre histoire, avec les hauts et les bas.",
+   "meeting": {
+    "text": "regarder votre frise et repérer ensemble ce qui vous rendait proches pendant les périodes heureuses."
+   }
+  },
+  {
+   "number": 6,
+   "month": 2,
+   "emoji": "🗨️",
+   "title": "Les besoins non dits",
+   "questions": [
+    "De quoi as-tu besoin dans notre couple, que tu ne m'as jamais vraiment demandé ?",
+    "Qu'est-ce qui t'empêche de le demander ?",
+    "Quand te sens-tu seul, même quand je suis là ?",
+    "Qu'est-ce qui te ferait te sentir choisi, et pas seulement « là par habitude » ?"
+   ],
+   "bonus": "qu'est-ce que tu as arrêté de demander parce que tu pensais que ça ne servait à rien ?",
+   "bigChallenge": "chacun formule une demande claire et concrète à l'autre, en commençant par « J'aimerais que… ». L'autre essaie de la réaliser dans la semaine.",
+   "meeting": {
+    "text": "chacun dit ce qu'il a ressenti en recevant la demande de l'autre, puis en la réalisant."
+   }
+  },
+  {
+   "number": 7,
+   "month": 2,
+   "emoji": "🪨",
+   "title": "Les petites rancunes",
+   "intro": "Avec le temps, de petites déceptions s'accumulent et forment un mur entre deux personnes. Cette semaine, on enlève quelques pierres.",
+   "questions": [
+    "Y a-t-il un moment où tu t'es senti déçu par moi, et dont on n'a jamais reparlé ?",
+    "Qu'aurais-tu eu besoin que je fasse, à ce moment-là ?",
+    "Y a-t-il quelque chose pour lequel tu aimerais t'excuser auprès de moi ?",
+    "Qu'est-ce qui t'aiderait à tourner la page ?"
+   ],
+   "bonus": "quel reproche te fais-tu à toi-même, dans notre couple ?",
+   "bigChallenge": "chacun choisit une seule déception, la plus importante, et l'écrit à l'autre, calmement.",
+   "meeting": {
+    "text": "chacun lit la déception de l'autre. On écoute, on ne se défend pas, et on termine par : « Je comprends que ça t'ait fait mal. » Si on en a envie, on ajoute des excuses."
+   }
+  },
+  {
+   "number": 8,
+   "month": 2,
+   "emoji": "💪",
+   "title": "Ce qui nous tient",
+   "questions": [
+    "Pourquoi es-tu toujours là, avec moi ?",
+    "Qu'est-ce qu'on fait bien, tous les deux ?",
+    "Quelle épreuve avons-nous traversée ensemble, et qui montre notre force ?",
+    "Qu'est-ce qui te donne de l'espoir pour nous ?"
+   ],
+   "bonus": "qu'est-ce que tu ne retrouverais avec personne d'autre que moi ?",
+   "bigChallenge": "écrire chacun « les 10 raisons pour lesquelles je t'ai choisi, et je te choisis encore ».",
+   "meeting": {
+    "text": "lire vos listes à voix haute, puis remplir le 🌡️ thermomètre du couple."
+   }
+  },
+  {
+   "number": 9,
+   "month": 3,
+   "emoji": "🎢",
+   "title": "La nouveauté",
+   "intro": "Le cerveau s'attache à ce qui est nouveau. Faire une chose inédite à deux rapproche plus qu'une soirée habituelle, même réussie.",
+   "questions": [
+    "Qu'est-ce qu'on n'a jamais fait ensemble et que tu aimerais essayer ?",
+    "Quel endroit aimerais-tu découvrir avec moi ?",
+    "Qu'est-ce qui te fait peur de changer dans nos habitudes ?",
+    "Quelle petite folie te ferait vraiment plaisir ?"
+   ],
+   "bonus": "si on avait 48 heures et aucune contrainte, qu'est-ce qu'on ferait ?",
+   "bigChallenge": "faire une activité que vous n'avez jamais faite ensemble (cours de cuisine, escalade, karaoké, balade dans une ville inconnue…).",
+   "meeting": {
+    "text": "raconter chacun le moment préféré de cette nouvelle expérience."
+   }
+  },
+  {
+   "number": 10,
+   "month": 3,
+   "emoji": "🎲",
+   "title": "Le jeu",
+   "questions": [
+    "À quoi aimais-tu jouer quand tu étais enfant ?",
+    "Quand est-ce que je t'ai fait le plus rire ?",
+    "Qu'est-ce qui te rend plus léger avec moi ?",
+    "Quel jeu aimerais-tu qu'on fasse plus souvent ?"
+   ],
+   "bonus": "quel surnom ridicule pourrais-tu me donner ? 😄",
+   "bigChallenge": "une soirée jeux sans téléphone, avec un gage pour le perdant (choisi à l'avance, gentil et drôle).",
+   "meeting": {
+    "text": "jouer au 🎲 « Devine » : chacun répond à 5 questions à la place de l'autre, puis on compare."
+   }
+  },
+  {
+   "number": 11,
+   "month": 3,
+   "emoji": "🤗",
+   "title": "La tendresse",
+   "intro": "La tendresse n'est pas une étape vers autre chose : elle compte pour elle-même. Cette semaine, aucun geste n'est une « invitation ».",
+   "questions": [
+    "Quel geste tendre te manque le plus ?",
+    "Où aimes-tu être touché, sans que ce soit sensuel ?",
+    "Quand est-ce que tu t'es senti le plus en sécurité dans mes bras ?",
+    "Qu'est-ce qui te fait te sentir désiré, au quotidien ?"
+   ],
+   "bonus": "quel câlin ne dure jamais assez longtemps, selon toi ?",
+   "bigChallenge": "chaque jour, un câlin d'au moins 20 secondes, sans rien dire.",
+   "meeting": {
+    "text": "un massage des mains ou des épaules, chacun son tour, 10 minutes chacun."
+   }
+  },
+  {
+   "number": 12,
+   "month": 3,
+   "emoji": "💋",
+   "title": "Le désir, sans pression",
+   "questions": [
+    "Qu'est-ce qui, selon toi, a éteint un peu le désir entre nous ? (fatigue, stress, charge mentale, routine…)",
+    "Qu'est-ce qui t'aide à te sentir disponible et détendu ?",
+    "Qu'est-ce qui te donne envie de moi ?",
+    "Qu'est-ce que tu aimerais qu'on ose un peu plus ?"
+   ],
+   "bonus": "de quel souvenir intime gardes-tu le meilleur souvenir ?",
+   "bigChallenge": "organiser chacun un « rendez-vous surprise » pour l'autre : ambiance, musique, attention. Ce qui s'y passe ensuite est libre : rien n'est obligatoire.",
+   "meeting": {
+    "text": "parler de ce que chacun a aimé dans la surprise de l'autre, puis remplir le 🌡️ thermomètre du couple."
+   },
+   "notes": [
+    "🔒 Les réponses de cette semaine sont protégées par un code. Chacun peut passer une question, sans avoir à se justifier."
+   ]
+  },
+  {
+   "number": 13,
+   "month": 4,
+   "emoji": "🔁",
+   "title": "Nos rituels",
+   "questions": [
+    "Parmi tout ce qu'on a fait depuis le début, qu'est-ce que tu veux absolument garder ?",
+    "Quel petit rituel quotidien nous ferait du bien (un café ensemble, un message à midi, un câlin avant de dormir) ?",
+    "Quel rituel de la semaine aimerais-tu qu'on protège, quoi qu'il arrive ?"
+   ],
+   "bonus": "quel rituel de nos débuts aimerais-tu faire revivre ?",
+   "bigChallenge": "choisir ensemble 1 rituel par jour, 1 par semaine et 1 par mois, et les noter dans l'appli.",
+   "meeting": {
+    "text": "écrire votre « charte du couple » en 5 phrases maximum."
+   }
+  },
+  {
+   "number": 14,
+   "month": 4,
+   "emoji": "🧯",
+   "title": "Quand la routine revient",
+   "intro": "La routine reviendra : c'est normal. L'important est de la repérer tôt.",
+   "questions": [
+    "Quels sont mes signes à moi quand je commence à m'éloigner ?",
+    "Comment aimerais-tu que je te le dise, si je sens qu'on s'éloigne ?",
+    "Qu'est-ce qui nous aide le plus à nous retrouver rapidement ?"
+   ],
+   "bonus": "quelle phrase-code pourrait vouloir dire « j'ai besoin de toi » ?",
+   "bigChallenge": "créer votre « kit anti-routine » : 5 idées de sorties, 5 petites attentions, 5 questions à se poser.",
+   "meeting": {
+    "text": "choisir ensemble votre signal d'alerte et ce que vous ferez quand l'un de vous l'utilisera."
+   }
+  },
+  {
+   "number": 15,
+   "month": 4,
+   "emoji": "🧭",
+   "title": "Nos projets",
+   "questions": [
+    "Où te vois-tu avec moi dans 5 ans ?",
+    "Quel projet aimerais-tu qu'on construise ensemble ?",
+    "De quoi as-tu besoin de ma part pour réaliser tes projets à toi ?"
+   ],
+   "bonus": "quel voyage aimerais-tu qu'on fasse avant 10 ans ?",
+   "bigChallenge": "faire une première action concrète pour un projet commun (réserver, épargner, s'inscrire…).",
+   "meeting": {
+    "text": "faire votre tableau de rêves à deux, sur papier ou dans l'appli."
+   }
+  },
+  {
+   "number": 16,
+   "month": 4,
+   "emoji": "🏁",
+   "title": "Le grand bilan",
+   "questions": [
+    "Qu'est-ce qui a le plus changé entre nous depuis 4 mois ?",
+    "À quel moment du programme t'es-tu senti le plus aimé ?",
+    "Qu'est-ce que tu veux me dire aujourd'hui, que tu n'arrivais plus à dire avant ?"
+   ],
+   "bonus": "quel mot résume notre couple aujourd'hui ?",
+   "bigChallenge": "écrire une lettre à l'autre, à ouvrir dans 6 mois. L'appli la garde et vous l'envoie à la date prévue. 💌",
+   "meeting": {
+    "text": "un vrai rendez-vous pour fêter la fin du programme, puis remplir une dernière fois le 🌡️ thermomètre du couple et regarder votre courbe depuis le début."
+   },
+   "notes": [
+    "🎉 Et après ? L'appli vous propose de continuer avec le mode « Entretien » : une question par jour et un tête-à-tête par semaine, pour garder l'élan."
+   ]
+  }
+ ]
+}
