@@ -5,6 +5,7 @@ import '../../content/content.dart';
 import '../../state/app_state.dart';
 import '../../theme.dart';
 import '../../widgets/common.dart';
+import 'us.dart';
 
 class ProgramScreen extends StatelessWidget {
   const ProgramScreen({super.key});
@@ -45,7 +46,18 @@ class ProgramScreen extends StatelessWidget {
                   backgroundColor: DuomiColors.peach,
                 ),
               ),
-              const SizedBox(height: 22),
+              const SizedBox(height: 18),
+              if (!finished) ...[
+                const CardLabel('📍', 'Cette semaine'),
+                const SizedBox(height: 10),
+                _WeekTile(week: p.weeks[currentWeek - 1], state: 1),
+                const SizedBox(height: 12),
+              ],
+              const CardLabel('📊', 'Où en êtes-vous ?'),
+              const SizedBox(height: 10),
+              ...usSections(context),
+              const CardLabel('🗺️', 'Tout le programme'),
+              const SizedBox(height: 12),
               for (final m in p.months) ...[
                 Text('${m.emoji} Mois ${m.number} – ${m.title}', style: t.titleLarge),
                 const SizedBox(height: 4),
@@ -238,6 +250,9 @@ class _EntretienOverview extends StatelessWidget {
               Text('Une question par jour, un défi et un tête-à-tête par semaine, pour que votre couple reste vivant.',
                   style: t.bodyLarge),
               const SizedBox(height: 18),
+              const CardLabel('📊', 'Où en êtes-vous ?'),
+              const SizedBox(height: 10),
+              ...usSections(context),
               const CardLabel('📅', 'Un thème par jour'),
               const SizedBox(height: 10),
               DuomiCard(

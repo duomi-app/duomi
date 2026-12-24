@@ -27,7 +27,8 @@ const _emulator = FirebaseOptions(
 );
 
 FirebaseOptions get firebaseOptions => useEmulator ? _emulator : _prod;
-bool get firebaseReady => firebaseOptions.apiKey.isNotEmpty;
+/// DEMO=true : appli sans serveur, partenaire simulé (pour les tests).
+bool get firebaseReady => firebaseOptions.apiKey.isNotEmpty && !const bool.fromEnvironment('DEMO');
 
 /// L'adresse de l'appli en ligne, ajoutée au message d'invitation (vide tant qu'elle n'est pas publiée).
 const appUrl = 'https://duomi-app.github.io/duomi/';

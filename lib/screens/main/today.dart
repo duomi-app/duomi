@@ -86,37 +86,66 @@ class TodayScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: 14),
               ],
-              _WeatherCard(s: s),
-              const SizedBox(height: 14),
-              _QuestionCard(slot: plan.question, s: s, big: true, progress: plan.weekProgress),
-              if (plan.bonus != null) ...[
-                const SizedBox(height: 14),
-                if (s.format10)
-                  _QuestionCard(slot: plan.bonus!, s: s, emoji: '➕')
-                else
-                  TextButton.icon(
-                    onPressed: () => s.update((x) => x.format10 = true),
-                    icon: const Icon(Icons.add),
-                    label: const Text('Ajouter la question bonus (format 10 minutes)'),
-                  ),
-              ],
-              if (plan.thermometerPeriod != null) ...[
-                const SizedBox(height: 14),
-                _ThermometerCard(period: plan.thermometerPeriod!, s: s),
-              ],
-              if (plan.smallChallenge != null) ...[
-                const SizedBox(height: 14),
-                _TaskCard(emoji: '✨', label: 'Petit défi du jour', task: plan.smallChallenge!, s: s),
-              ],
-              const SizedBox(height: 14),
-              _TaskCard(emoji: '🎯', label: 'Défi de la semaine', task: plan.bigChallenge, s: s),
-              const SizedBox(height: 14),
-              _MeetingCard(task: plan.meeting, s: s),
+              ..._steps(context, plan, s),
             ],
           ),
         ),
       ),
     );
+  }
+
+  /// Les étapes du jour, numérotées, dans l'ordre où les faire.
+  List<Widget> _steps(BuildContext context, TodayPlan plan, AppState s) {
+    final steps = <(String, bool, Widget)>[
+      ('Ma météo du jour', s.weather[s.todayKey]?.mine != null,
+          s.weather[s.todayKey]?.mine != null ? _WeatherDone(s: s) : _WeatherCard(s: s)),
+      ('La question du jour', s.answers[plan.question.key]?.mine != null,
+          _QuestionCard(slot: plan.question, s: s, big: true, progress: plan.weekProgress)),
+      if (plan.bonus != null && s.format10)
+        ('La question bonus', s.answers[plan.bonus!.key]?.mine != null, _QuestionCard(slot: plan.bonus!, s: s, emoji: '➕')),
+      if (plan.thermometerPeriod != null)
+        ('Le thermomètre du mois', false, _ThermometerCard(period: plan.thermometerPeriod!, s: s)),
+    ];
+    final doneCount = steps.where((x) => x.$2).length;
+    final allDone = doneCount == steps.length;
+    final t = Theme.of(context).textTheme;
+    return [
+      if (allDone)
+        DuomiCard(
+          color: DuomiColors.peach,
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text("🎉 C'est tout pour aujourd'hui !", style: t.titleLarge),
+              const SizedBox(height: 6),
+              Text(
+                s.agreeForMe('Bravo, tu as fait ton moment Duomi. Revenez demain pour la suite. '
+                    "Envie d'aller plus loin ? Jetez un œil à l'onglet Défis."),
+              ),
+            ],
+          ),
+        )
+      else
+        Row(
+          children: [
+            Expanded(
+              child: Text('Ton moment du jour · environ 5 minutes',
+                  style: t.titleMedium?.copyWith(fontWeight: FontWeight.w800)),
+            ),
+            Pill('$doneCount/${steps.length} fait'),
+          ],
+        ),
+      const SizedBox(height: 14),
+      for (final (i, st) in steps.indexed) ...[
+        _StepHeader(number: i + 1, title: st.$1, done: st.$2),
+        const SizedBox(height: 8),
+        st.$3,
+        const SizedBox(height: 18),
+      ],
+      if (!allDone)
+        const Text('Les défis et le tête-à-tête de la semaine sont dans l\'onglet Défis.',
+            textAlign: TextAlign.center, style: TextStyle(color: DuomiColors.inkSoft)),
+    ];
   }
 
   String _contextLine(TodayPlan p, Content c) {
@@ -254,99 +283,6 @@ class _QuestionCard extends StatelessWidget {
   }
 }
 
-class _TaskCard extends StatelessWidget {
-  const _TaskCard({required this.emoji, required this.label, required this.task, required this.s});
-  final String emoji;
-  final String label;
-  final TaskSlot task;
-  final AppState s;
-
-  @override
-  Widget build(BuildContext context) {
-    final isDone = s.done.contains(task.key);
-    return DuomiCard(
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          CardLabel(emoji, label, trailing: isDone ? const Pill('Fait ✓') : null),
-          const SizedBox(height: 10),
-          Text(task.title, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600, height: 1.4)),
-          const SizedBox(height: 10),
-          Align(
-            alignment: Alignment.centerLeft,
-            child: TextButton.icon(
-              onPressed: () => s.toggleDone(task.key),
-              icon: Icon(isDone ? Icons.check_circle : Icons.radio_button_unchecked, color: DuomiColors.terracotta),
-              label: Text(isDone ? 'Fait !' : "C'est fait"),
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-}
-
-class _MeetingCard extends StatelessWidget {
-  const _MeetingCard({required this.task, required this.s});
-  final TaskSlot task;
-  final AppState s;
-
-  @override
-  Widget build(BuildContext context) {
-    final isDone = s.done.contains(task.key);
-    final plan = s.meetingPlans[task.key];
-    return DuomiCard(
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          CardLabel('☕', 'Tête-à-tête de la semaine', trailing: isDone ? const Pill('Fait ✓') : null),
-          const SizedBox(height: 10),
-          Text(task.title, style: Theme.of(context).textTheme.titleLarge),
-          if (task.text != null) ...[const SizedBox(height: 6), Text(task.text!)],
-          for (final (i, step) in task.steps.indexed)
-            Padding(
-              padding: const EdgeInsets.only(top: 8),
-              child: Row(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text('${i + 1}.', style: const TextStyle(fontWeight: FontWeight.w900, color: DuomiColors.terracotta)),
-                  const SizedBox(width: 8),
-                  Expanded(child: Text(step)),
-                ],
-              ),
-            ),
-          const SizedBox(height: 12),
-          Row(
-            children: [
-              TextButton.icon(
-                onPressed: () async {
-                  final d = await showDatePicker(
-                    context: context,
-                    initialDate: s.today,
-                    firstDate: s.today,
-                    lastDate: s.today.add(const Duration(days: 14)),
-                    locale: const Locale('fr', 'FR'),
-                  );
-                  if (d != null) s.planMeeting(task.key, dateKey(d));
-                },
-                icon: const Icon(Icons.event),
-                label: Text(plan == null
-                    ? 'Planifier'
-                    : capitalize(DateFormat('EEEE d MMMM', 'fr_FR').format(parseDate(plan)))),
-              ),
-              const Spacer(),
-              TextButton(
-                onPressed: () => s.toggleDone(task.key),
-                child: Text(isDone ? 'Fait !' : "C'est fait"),
-              ),
-            ],
-          ),
-        ],
-      ),
-    );
-  }
-}
-
 class _ThermometerCard extends StatefulWidget {
   const _ThermometerCard({required this.period, required this.s});
   final String period;
@@ -383,6 +319,81 @@ class _ThermometerCardState extends State<_ThermometerCard> {
           FilledButton(
             onPressed: () => widget.s.setThermometer(widget.period, _value.round()),
             child: Text('Valider ${_value.round()}/10'),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Numéro d'étape (ou coche quand c'est fait) + titre.
+class _StepHeader extends StatelessWidget {
+  const _StepHeader({required this.number, required this.title, required this.done});
+  final int number;
+  final String title;
+  final bool done;
+
+  @override
+  Widget build(BuildContext context) => Row(
+        children: [
+          Container(
+            width: 30,
+            height: 30,
+            alignment: Alignment.center,
+            decoration: BoxDecoration(
+              color: done ? DuomiColors.sage : DuomiColors.terracotta,
+              shape: BoxShape.circle,
+            ),
+            child: done
+                ? const Icon(Icons.check, color: Colors.white, size: 18)
+                : Text('$number', style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900)),
+          ),
+          const SizedBox(width: 10),
+          Text(title,
+              style: TextStyle(
+                fontWeight: FontWeight.w800,
+                fontSize: 16,
+                color: done ? DuomiColors.inkSoft : DuomiColors.ink,
+                decoration: done ? TextDecoration.lineThrough : null,
+              )),
+        ],
+      );
+}
+
+/// Météo déjà donnée : une ligne compacte, modifiable.
+class _WeatherDone extends StatelessWidget {
+  const _WeatherDone({required this.s});
+  final AppState s;
+
+  @override
+  Widget build(BuildContext context) {
+    final w = s.weather[s.todayKey]!;
+    return DuomiCard(
+      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
+      child: Row(
+        children: [
+          Expanded(
+            child: Text(
+              'Toi ${weatherEmojis[w.mine!]}   ·   ${s.partnerName} ${w.partner == null ? '…' : weatherEmojis[w.partner!]}',
+              style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
+            ),
+          ),
+          TextButton(
+            onPressed: () => showModalBottomSheet(
+              context: context,
+              backgroundColor: DuomiColors.cream,
+              builder: (ctx) => Padding(
+                padding: const EdgeInsets.fromLTRB(20, 24, 20, 32),
+                child: WeatherPicker(
+                  value: w.mine,
+                  onChanged: (v) {
+                    s.setWeather(v);
+                    Navigator.pop(ctx);
+                  },
+                ),
+              ),
+            ),
+            child: const Text('Changer'),
           ),
         ],
       ),

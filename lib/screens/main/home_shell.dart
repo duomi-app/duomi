@@ -1,11 +1,14 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:provider/provider.dart';
 
+import '../../content/content.dart';
+import '../../state/app_state.dart';
+import 'challenges.dart';
 import 'me.dart';
 import 'program.dart';
 import 'today.dart';
-import 'us.dart';
 
-/// Les 4 onglets de l'appli.
+/// Les 4 onglets : ce qu'il y a à faire aujourd'hui, le programme, les défis, et moi.
 class HomeShell extends StatefulWidget {
   const HomeShell({super.key});
   @override
@@ -15,20 +18,28 @@ class HomeShell extends StatefulWidget {
 class _HomeShellState extends State<HomeShell> {
   int _tab = 0;
 
-  static const _pages = [TodayScreen(), ProgramScreen(), UsScreen(), MeScreen()];
+  static const _pages = [TodayScreen(), ProgramScreen(), ChallengesScreen(), MeScreen()];
 
   @override
-  Widget build(BuildContext context) => Scaffold(
-        body: IndexedStack(index: _tab, children: _pages),
-        bottomNavigationBar: NavigationBar(
-          selectedIndex: _tab,
-          onDestinationSelected: (i) => setState(() => _tab = i),
-          destinations: const [
-            NavigationDestination(icon: Text('🏠', style: TextStyle(fontSize: 22)), label: "Aujourd'hui"),
-            NavigationDestination(icon: Text('🗺️', style: TextStyle(fontSize: 22)), label: 'Programme'),
-            NavigationDestination(icon: Text('💞', style: TextStyle(fontSize: 22)), label: 'Nous'),
-            NavigationDestination(icon: Text('👤', style: TextStyle(fontSize: 22)), label: 'Moi'),
-          ],
-        ),
-      );
+  Widget build(BuildContext context) {
+    final s = context.watch<AppState>();
+    final left = ChallengesScreen.remaining(context.read<Content>(), s);
+    Widget icon(String e) => Text(e, style: const TextStyle(fontSize: 22));
+    return Scaffold(
+      body: IndexedStack(index: _tab, children: _pages),
+      bottomNavigationBar: NavigationBar(
+        selectedIndex: _tab,
+        onDestinationSelected: (i) => setState(() => _tab = i),
+        destinations: [
+          NavigationDestination(icon: icon('☀️'), label: "Aujourd'hui"),
+          NavigationDestination(icon: icon('🗺️'), label: 'Programme'),
+          NavigationDestination(
+            icon: Badge(isLabelVisible: left > 0, label: Text('$left'), child: icon('🎯')),
+            label: 'Défis',
+          ),
+          NavigationDestination(icon: icon('👤'), label: 'Moi'),
+        ],
+      ),
+    );
+  }
 }
