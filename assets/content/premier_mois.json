@@ -1,0 +1,1228 @@
+{
+ "levels": [
+  {
+   "id": "l1",
+   "emoji": "☕",
+   "title": "Premier café",
+   "fromDay": 1,
+   "cards": [
+    {
+     "id": "l1q1",
+     "type": "q",
+     "text": "Qu'est-ce qui t'a fait sourire cette semaine ?"
+    },
+    {
+     "id": "cc1",
+     "type": "cc",
+     "options": [
+      "Mer",
+      "Montagne"
+     ],
+     "text": "Mer ou Montagne ?"
+    },
+    {
+     "id": "l1q2",
+     "type": "q",
+     "text": "Ta chanson honteuse préférée, celle que tu chantes à fond seul en voiture ?"
+    },
+    {
+     "id": "cc2",
+     "type": "cc",
+     "options": [
+      "Chien",
+      "Chat"
+     ],
+     "text": "Chien ou Chat ?"
+    },
+    {
+     "id": "l1d1",
+     "type": "dv",
+     "text": "Au petit-déjeuner, tu es plutôt sucré ou salé ?"
+    },
+    {
+     "id": "l1q3",
+     "type": "q",
+     "text": "Le plat que tu pourrais manger tous les jours sans te lasser ?"
+    },
+    {
+     "id": "cc3",
+     "type": "cc",
+     "options": [
+      "Lève-tôt",
+      "Couche-tard"
+     ],
+     "text": "Lève-tôt ou Couche-tard ?"
+    },
+    {
+     "id": "l1q4",
+     "type": "q",
+     "text": "Un talent caché que peu de gens connaissent ?"
+    },
+    {
+     "id": "cc4",
+     "type": "cc",
+     "options": [
+      "Sucré",
+      "Salé"
+     ],
+     "text": "Sucré ou Salé ?"
+    },
+    {
+     "id": "l1d2",
+     "type": "dv",
+     "text": "Pour te préparer avant de sortir, il te faut moins de 15 minutes, 30 minutes, ou plus d'une heure ?"
+    },
+    {
+     "id": "l1q5",
+     "type": "q",
+     "text": "Le dernier film ou la dernière série qui t'a vraiment marqué ?"
+    },
+    {
+     "id": "cc5",
+     "type": "cc",
+     "options": [
+      "Ville",
+      "Campagne"
+     ],
+     "text": "Ville ou Campagne ?"
+    },
+    {
+     "id": "l1q6",
+     "type": "q",
+     "text": "Ton dimanche idéal, du réveil au coucher ?"
+    },
+    {
+     "id": "cc6",
+     "type": "cc",
+     "options": [
+      "Film",
+      "Série"
+     ],
+     "text": "Film ou Série ?"
+    },
+    {
+     "id": "l1d3",
+     "type": "dv",
+     "text": "En vacances, tu préfères un programme chargé ou rien de prévu ?"
+    },
+    {
+     "id": "l1q7",
+     "type": "q",
+     "text": "Un souvenir d'enfance qui te fait encore rire ?"
+    },
+    {
+     "id": "cc7",
+     "type": "cc",
+     "options": [
+      "Été",
+      "Hiver"
+     ],
+     "text": "Été ou Hiver ?"
+    },
+    {
+     "id": "l1q8",
+     "type": "q",
+     "text": "Le surnom qu'on te donnait petit, et pourquoi ?"
+    },
+    {
+     "id": "cc8",
+     "type": "cc",
+     "options": [
+      "Texto",
+      "Appel"
+     ],
+     "text": "Texto ou Appel ?"
+    },
+    {
+     "id": "l1d4",
+     "type": "dv",
+     "text": "Le genre de film que tu choisis en premier : comédie, action, romance ou horreur ?"
+    },
+    {
+     "id": "l1q9",
+     "type": "q",
+     "text": "Quelle est la chose la plus spontanée que tu aies faite ?"
+    },
+    {
+     "id": "cc9",
+     "type": "cc",
+     "options": [
+      "Soirée à la maison",
+      "Sortie entre amis"
+     ],
+     "text": "Soirée à la maison ou Sortie entre amis ?"
+    },
+    {
+     "id": "l1q10",
+     "type": "q",
+     "text": "Un endroit où tu te sens vraiment bien ?"
+    },
+    {
+     "id": "cc10",
+     "type": "cc",
+     "options": [
+      "Organisé",
+      "Improvisé"
+     ],
+     "text": "Organisé ou Improvisé ?"
+    },
+    {
+     "id": "l1d5",
+     "type": "dv",
+     "text": "Quand il y a un problème, tu en parles tout de suite, ou tu attends un peu ?"
+    },
+    {
+     "id": "l1q11",
+     "type": "q",
+     "text": "Qu'est-ce que tes amis disent de toi quand tu n'es pas là ?"
+    },
+    {
+     "id": "cc11",
+     "type": "cc",
+     "options": [
+      "Thé",
+      "Café"
+     ],
+     "text": "Thé ou Café ?"
+    },
+    {
+     "id": "l1q12",
+     "type": "q",
+     "text": "Ta plus grosse peur un peu ridicule ?"
+    },
+    {
+     "id": "cc12",
+     "type": "cc",
+     "options": [
+      "Livre",
+      "Podcast"
+     ],
+     "text": "Livre ou Podcast ?"
+    },
+    {
+     "id": "l1d6",
+     "type": "dv",
+     "text": "Tu as plutôt beaucoup d'amis, ou quelques amis très proches ?"
+    },
+    {
+     "id": "l1q13",
+     "type": "q",
+     "text": "Le métier que tu voulais faire à 10 ans ?"
+    },
+    {
+     "id": "cc13",
+     "type": "cc",
+     "options": [
+      "Road trip",
+      "Hôtel tout compris"
+     ],
+     "text": "Road trip ou Hôtel tout compris ?"
+    },
+    {
+     "id": "l1q14",
+     "type": "q",
+     "text": "Si tu gagnais une journée entièrement libre demain, tu ferais quoi ?"
+    },
+    {
+     "id": "cc14",
+     "type": "cc",
+     "options": [
+      "Cuisiner",
+      "Commander"
+     ],
+     "text": "Cuisiner ou Commander ?"
+    },
+    {
+     "id": "l1q15",
+     "type": "q",
+     "text": "Quelle petite chose peut te mettre de bonne humeur pour toute la journée ?"
+    },
+    {
+     "id": "cc15",
+     "type": "cc",
+     "options": [
+      "Toujours à l'heure",
+      "Toujours 5 minutes en retard"
+     ],
+     "text": "Toujours à l'heure ou Toujours 5 minutes en retard ?"
+    },
+    {
+     "id": "l1q16",
+     "type": "q",
+     "text": "Un voyage qui t'a changé, même un peu ?"
+    },
+    {
+     "id": "cc16",
+     "type": "cc",
+     "options": [
+      "Musique douce",
+      "Musique à fond"
+     ],
+     "text": "Musique douce ou Musique à fond ?"
+    },
+    {
+     "id": "l1q17",
+     "type": "q",
+     "text": "Qu'est-ce que tu as pensé de moi la première fois ? (On a le droit d'être honnête.)"
+    },
+    {
+     "id": "cc17",
+     "type": "cc",
+     "options": [
+      "Plage",
+      "Musée"
+     ],
+     "text": "Plage ou Musée ?"
+    },
+    {
+     "id": "l1q18",
+     "type": "q",
+     "text": "Ton premier souvenir de vacances ?"
+    },
+    {
+     "id": "cc18",
+     "type": "cc",
+     "options": [
+      "Rire aux éclats",
+      "Sourire en coin"
+     ],
+     "text": "Rire aux éclats ou Sourire en coin ?"
+    },
+    {
+     "id": "l1q19",
+     "type": "q",
+     "text": "Tu as une passion dont tu pourrais parler pendant des heures ?"
+    },
+    {
+     "id": "cc19",
+     "type": "cc",
+     "options": [
+      "Surprise",
+      "Tout prévoir"
+     ],
+     "text": "Surprise ou Tout prévoir ?"
+    },
+    {
+     "id": "l1q20",
+     "type": "q",
+     "text": "Qu'est-ce qui te donne envie de revoir quelqu'un après un premier rendez-vous ?"
+    },
+    {
+     "id": "cc20",
+     "type": "cc",
+     "options": [
+      "Coucher de soleil",
+      "Lever de soleil"
+     ],
+     "text": "Coucher de soleil ou Lever de soleil ?"
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "emoji": "🌱",
+   "title": "On se découvre",
+   "fromDay": 8,
+   "cards": [
+    {
+     "id": "l2q1",
+     "type": "q",
+     "text": "Trois mots que tes proches utiliseraient pour te décrire ?"
+    },
+    {
+     "id": "l2q2",
+     "type": "q",
+     "text": "Quand tu es fatigué ou stressé, ça se voit comment ?"
+    },
+    {
+     "id": "l2q3",
+     "type": "q",
+     "text": "Qu'est-ce qui t'agace tout de suite chez quelqu'un ?"
+    },
+    {
+     "id": "l2q4",
+     "type": "q",
+     "text": "Tu es plutôt du genre à dire les choses franchement, ou à prendre des gants ?"
+    },
+    {
+     "id": "l2d1",
+     "type": "dv",
+     "text": "Quand tu es contrarié, tu préfères en parler tout de suite, ou prendre du recul ?"
+    },
+    {
+     "id": "l2q5",
+     "type": "q",
+     "text": "Comment tu réagis quand on te fait une critique ?"
+    },
+    {
+     "id": "l2q6",
+     "type": "q",
+     "text": "Une qualité dont tu es fier ?"
+    },
+    {
+     "id": "l2q7",
+     "type": "q",
+     "text": "Un défaut que tu assumes ?"
+    },
+    {
+     "id": "l2q8",
+     "type": "q",
+     "text": "Qu'est-ce qui te fait te sentir vraiment écouté ?"
+    },
+    {
+     "id": "l2d2",
+     "type": "dv",
+     "text": "Ce qui te fait le plus te sentir aimé : les mots, les gestes, les cadeaux, le temps ou les attentions ?"
+    },
+    {
+     "id": "l2q9",
+     "type": "q",
+     "text": "À quoi ressemble une semaine normale pour toi ?"
+    },
+    {
+     "id": "l2q10",
+     "type": "q",
+     "text": "Le téléphone pendant un repas à deux : pas de souci, ou ça dérange ?"
+    },
+    {
+     "id": "l2q11",
+     "type": "q",
+     "text": "Tu as besoin de combien de moments seul par semaine pour être bien ?"
+    },
+    {
+     "id": "l2q12",
+     "type": "q",
+     "text": "Le sport, la cuisine, le ménage : qu'est-ce qui fait partie de ton quotidien ?"
+    },
+    {
+     "id": "l2d3",
+     "type": "dv",
+     "text": "Ta plus grande qualité, selon toi ?"
+    },
+    {
+     "id": "l2q13",
+     "type": "q",
+     "text": "Quand on se voit peu, comment tu aimes avoir des nouvelles : messages toute la journée, un appel le soir, ou juste de temps en temps ?"
+    },
+    {
+     "id": "l2q14",
+     "type": "q",
+     "text": "Les réseaux sociaux, ça prend quelle place dans ta vie ?"
+    },
+    {
+     "id": "l2q15",
+     "type": "q",
+     "text": "Qui sont les personnes les plus importantes pour toi aujourd'hui ?"
+    },
+    {
+     "id": "l2q16",
+     "type": "q",
+     "text": "Comment se passent les repas de famille chez toi ?"
+    },
+    {
+     "id": "l2d4",
+     "type": "dv",
+     "text": "Tu es plutôt économe ou dépensier ?"
+    },
+    {
+     "id": "l2q17",
+     "type": "q",
+     "text": "Ton meilleur ami, tu le connais depuis quand ? Qu'est-ce qui fait que ça dure ?"
+    },
+    {
+     "id": "l2q18",
+     "type": "q",
+     "text": "Qu'est-ce que ta dernière relation t'a appris sur toi ? (Pas besoin de détails, et le joker est permis.)"
+    },
+    {
+     "id": "l2q19",
+     "type": "q",
+     "text": "À quel moment tu as l'impression de vraiment faire confiance à quelqu'un ?"
+    },
+    {
+     "id": "l2q20",
+     "type": "q",
+     "text": "Quelle est la chose qu'on doit savoir sur toi pour bien te comprendre ?"
+    },
+    {
+     "id": "l2d5",
+     "type": "dv",
+     "text": "Ton premier réflexe le matin : téléphone, café, douche ou encore 5 minutes au lit ?"
+    },
+    {
+     "id": "l2q21",
+     "type": "q",
+     "text": "Qu'est-ce qui te fait te sentir aimé : les mots, les gestes, les cadeaux, le temps passé ensemble ou les attentions ?"
+    },
+    {
+     "id": "l2q22",
+     "type": "q",
+     "text": "Comment tu montres à quelqu'un qu'il compte pour toi ?"
+    },
+    {
+     "id": "l2q23",
+     "type": "q",
+     "text": "Qu'est-ce qui t'a donné envie de continuer à me parler ?"
+    },
+    {
+     "id": "l2q24",
+     "type": "q",
+     "text": "Qu'est-ce que tu aimerais qu'on découvre ensemble ces prochaines semaines ?"
+    },
+    {
+     "id": "l2d6",
+     "type": "dv",
+     "text": "Si tu partais vivre loin, ce qui te manquerait le plus : ta famille, tes amis, ta ville ou ton travail ?"
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "emoji": "🔭",
+   "title": "On se projette",
+   "fromDay": 16,
+   "cards": [
+    {
+     "id": "l3q1",
+     "type": "q",
+     "text": "Quelles sont les trois valeurs sans lesquelles tu ne pourrais pas vivre ?"
+    },
+    {
+     "id": "l3q2",
+     "type": "q",
+     "text": "Le mensonge : y a-t-il des petits mensonges acceptables pour toi ?"
+    },
+    {
+     "id": "l3q3",
+     "type": "q",
+     "text": "Qu'est-ce qui te rend fier dans la façon dont tu as été élevé ?"
+    },
+    {
+     "id": "l3q4",
+     "type": "q",
+     "text": "Pour toi, être fidèle, ça commence où et ça s'arrête où ?"
+    },
+    {
+     "id": "l3q5",
+     "type": "q",
+     "text": "Quelle cause ou quel sujet te tient vraiment à cœur ?"
+    },
+    {
+     "id": "l3q6",
+     "type": "q",
+     "text": "Qu'est-ce que le respect, concrètement, dans un couple ?"
+    },
+    {
+     "id": "l3q7",
+     "type": "q",
+     "text": "Dans un couple, tu as besoin de beaucoup de temps ensemble ou d'espace pour chacun ?"
+    },
+    {
+     "id": "l3q8",
+     "type": "q",
+     "text": "La jalousie : un peu, c'est mignon, ou jamais ?"
+    },
+    {
+     "id": "l3q9",
+     "type": "q",
+     "text": "Une dispute, pour toi, ça se règle comment ?"
+    },
+    {
+     "id": "l3q10",
+     "type": "q",
+     "text": "Vivre ensemble : tu l'imagines plutôt vite, ou après longtemps ?"
+    },
+    {
+     "id": "l3q11",
+     "type": "q",
+     "text": "Les tâches de la maison : comment tu imagines le partage ?"
+    },
+    {
+     "id": "l3q12",
+     "type": "q",
+     "text": "Quel couple autour de toi t'inspire, et pourquoi ?"
+    },
+    {
+     "id": "l3q13",
+     "type": "q",
+     "text": "Qu'est-ce qui pourrait te faire partir d'une relation ?"
+    },
+    {
+     "id": "l3q14",
+     "type": "q",
+     "text": "Une amitié très proche avec quelqu'un qui pourrait plaire, quand on est en couple : aucun problème, ou ça dépend ?"
+    },
+    {
+     "id": "l3q15",
+     "type": "q",
+     "text": "Tu es plutôt économe ou dépensier ? Donne un exemple."
+    },
+    {
+     "id": "l3q16",
+     "type": "q",
+     "text": "Au restaurant au début d'une relation : chacun paie, on alterne, ou l'un des deux paie ?"
+    },
+    {
+     "id": "l3q17",
+     "type": "q",
+     "text": "Plus tard en couple : compte commun, comptes séparés, ou un peu des deux ?"
+    },
+    {
+     "id": "l3q18",
+     "type": "q",
+     "text": "Quelle place le travail prend dans ta vie, et quelle place tu voudrais qu'il prenne ?"
+    },
+    {
+     "id": "l3q19",
+     "type": "q",
+     "text": "Ton grand projet pour les cinq prochaines années ?"
+    },
+    {
+     "id": "l3q20",
+     "type": "q",
+     "text": "Tu as envie d'avoir des enfants un jour ? Sans pression, juste pour savoir."
+    },
+    {
+     "id": "l3q21",
+     "type": "q",
+     "text": "Si oui : plutôt bientôt, dans quelques années, ou tu ne sais pas encore ?"
+    },
+    {
+     "id": "l3q22",
+     "type": "q",
+     "text": "Qu'est-ce que tu voudrais transmettre à tes enfants, si tu en as ?"
+    },
+    {
+     "id": "l3q23",
+     "type": "q",
+     "text": "La belle-famille : proche et présente, ou chacun chez soi ?"
+    },
+    {
+     "id": "l3q24",
+     "type": "q",
+     "text": "Où te vois-tu vivre plus tard : ici, ailleurs en France, à l'étranger ?"
+    },
+    {
+     "id": "l3q25",
+     "type": "q",
+     "text": "Qu'est-ce qui t'a surpris chez moi depuis qu'on se connaît ?"
+    },
+    {
+     "id": "l3q26",
+     "type": "q",
+     "text": "Qu'est-ce que tu aimerais qu'on fasse ensemble dans les prochains mois ?"
+    },
+    {
+     "id": "l3q27",
+     "type": "q",
+     "text": "Il y a un sujet dont tu as peur de parler avec moi ? (Le joker est permis.)"
+    },
+    {
+     "id": "l3q28",
+     "type": "q",
+     "text": "Avec tout ce qu'on s'est dit ce mois-ci, qu'est-ce que tu retiens de nous ?"
+    }
+   ]
+  }
+ ],
+ "faith": {
+  "id": "foi",
+  "emoji": "🕊️",
+  "title": "Foi & valeurs",
+  "fromDay": 8,
+  "cards": [
+   {
+    "id": "foi1",
+    "type": "q",
+    "text": "Qu'est-ce que la foi, ou la spiritualité, t'apporte au quotidien ?"
+   },
+   {
+    "id": "foi2",
+    "type": "q",
+    "text": "Quelle place la prière, la méditation ou la pratique a-t-elle dans ta journée ou ta semaine ?"
+   },
+   {
+    "id": "foi3",
+    "type": "q",
+    "text": "Ta foi a-t-elle changé au fil de ta vie ? Comment ?"
+   },
+   {
+    "id": "foi4",
+    "type": "q",
+    "text": "Y a-t-il un moment où ta foi, ou tes convictions, t'ont vraiment aidé ?"
+   },
+   {
+    "id": "foi5",
+    "type": "q",
+    "text": "Est-ce important pour toi que la personne avec qui tu construis partage ta foi ? Pourquoi ?"
+   },
+   {
+    "id": "foi6",
+    "type": "q",
+    "text": "Ce que tu manges ou ne manges pas, c'est important pour toi au quotidien ?"
+   },
+   {
+    "id": "foi7",
+    "type": "q",
+    "text": "Les fêtes religieuses ou traditionnelles : tu les vis comment, et avec qui ?"
+   },
+   {
+    "id": "foi8",
+    "type": "q",
+    "text": "Le jour de repos, le jeûne, les temps de prière : y a-t-il des moments que je dois connaître pour bien m'organiser avec toi ?"
+   },
+   {
+    "id": "foi9",
+    "type": "q",
+    "text": "L'alcool, les sorties, la tenue : y a-t-il des choses importantes pour toi à savoir dès maintenant ?"
+   },
+   {
+    "id": "foi10",
+    "type": "q",
+    "text": "Pour toi, apprendre à se connaître, c'est en vue du mariage, ou on verra ?"
+   },
+   {
+    "id": "foi11",
+    "type": "q",
+    "text": "À quel moment aimerais-tu me présenter à ta famille ?"
+   },
+   {
+    "id": "foi12",
+    "type": "q",
+    "text": "L'avis de ta famille sur la personne que tu choisis : il compte jusqu'où ?"
+   },
+   {
+    "id": "foi13",
+    "type": "q",
+    "text": "Y a-t-il des étapes ou des limites importantes pour toi avant le mariage ? (Le joker est permis.)"
+   },
+   {
+    "id": "foi14",
+    "type": "q",
+    "text": "Un couple de deux religions, ou un croyant et un non-croyant : c'est possible pour toi ? À quelles conditions ?"
+   },
+   {
+    "id": "foi15",
+    "type": "q",
+    "text": "Le mariage : religieux, civil, les deux, ou pas de mariage ?"
+   },
+   {
+    "id": "foi16",
+    "type": "q",
+    "text": "Dans quelle foi, ou sans foi, aimerais-tu élever tes enfants ?"
+   },
+   {
+    "id": "foi17",
+    "type": "q",
+    "text": "Si vos enfants choisissaient plus tard une autre voie que la tienne, comment le vivrais-tu ?"
+   },
+   {
+    "id": "foi18",
+    "type": "q",
+    "text": "Qu'est-ce que tu aimerais transmettre de ta foi ou de tes valeurs, quoi qu'il arrive ?"
+   }
+  ]
+ },
+ "intimate": {
+  "id": "int",
+  "emoji": "🔒",
+  "title": "Plus intime",
+  "fromDay": 1,
+  "cards": [
+   {
+    "id": "int1",
+    "type": "q",
+    "text": "Les câlins, les mains qui se tiennent, les gestes tendres : tu en as besoin de beaucoup ?"
+   },
+   {
+    "id": "int2",
+    "type": "q",
+    "text": "La tendresse en public : ça te plaît, ou tu préfères la discrétion ?"
+   },
+   {
+    "id": "int3",
+    "type": "q",
+    "text": "Qu'est-ce qui te fait te sentir désiré, sans que ce soit physique ?"
+   },
+   {
+    "id": "int4",
+    "type": "q",
+    "text": "Un geste tout simple qui te touche particulièrement ?"
+   },
+   {
+    "id": "int5",
+    "type": "q",
+    "text": "Pour toi, l'intimité vient plutôt vite, ou avec le temps et la confiance ?"
+   },
+   {
+    "id": "int6",
+    "type": "q",
+    "text": "Qu'est-ce qui te met en confiance avec quelqu'un ?"
+   },
+   {
+    "id": "int7",
+    "type": "q",
+    "text": "Dire « pas ce soir » ou « pas encore » : c'est facile pour toi ? Comment aimerais-tu que l'autre réagisse ?"
+   },
+   {
+    "id": "int8",
+    "type": "q",
+    "text": "Parler de ses envies et de ses limites : naturel, ou difficile pour toi ?"
+   },
+   {
+    "id": "int9",
+    "type": "q",
+    "text": "Y a-t-il un sujet sur l'intimité qu'il vaut mieux aborder tôt, selon toi ?"
+   },
+   {
+    "id": "int10",
+    "type": "q",
+    "text": "Pour toi, l'intimité, c'est d'abord se rapprocher, se rassurer, ou montrer son amour ?"
+   },
+   {
+    "id": "int11",
+    "type": "q",
+    "text": "La fréquence ou la qualité : qu'est-ce qui compte le plus pour toi ?"
+   },
+   {
+    "id": "int12",
+    "type": "q",
+    "text": "Après une dispute, l'envie de proximité revient vite ou il faut du temps ?"
+   },
+   {
+    "id": "int13",
+    "type": "q",
+    "text": "Qu'est-ce qui entretient l'attirance avec le temps, selon toi ?"
+   },
+   {
+    "id": "int14",
+    "type": "q",
+    "text": "Si on n'a pas les mêmes besoins, comment tu imagines trouver un équilibre ?"
+   },
+   {
+    "id": "int15",
+    "type": "q",
+    "text": "Qu'est-ce que tu aimerais que l'autre sache, sans avoir à le dire ? (Le joker est permis.)"
+   }
+  ]
+ },
+ "scenarios": [
+  {
+   "id": "sc1",
+   "type": "sc",
+   "title": "Le resto raté",
+   "text": "Vous arrivez au restaurant prévu pour votre rendez-vous : il est fermé.",
+   "questions": [
+    "Tu proposes quoi ?",
+    "Ce genre d'imprévu, ça t'amuse ou ça te stresse ?"
+   ]
+  },
+  {
+   "id": "sc2",
+   "type": "sc",
+   "title": "L'addition",
+   "text": "Fin du premier dîner, l'addition arrive.",
+   "questions": [
+    "Tu fais quoi ?",
+    "Qu'est-ce que ça dit de toi ?"
+   ]
+  },
+  {
+   "id": "sc3",
+   "type": "sc",
+   "title": "Le silence",
+   "text": "Un blanc de 10 secondes dans la conversation.",
+   "questions": [
+    "Tu le combles tout de suite ou tu le laisses passer ?",
+    "Un silence gênant, c'est grave ?"
+   ]
+  },
+  {
+   "id": "sc4",
+   "type": "sc",
+   "title": "Le message",
+   "text": "Après le premier rendez-vous, aucun des deux n'a encore écrit.",
+   "questions": [
+    "Tu écris en premier ?",
+    "Combien de temps tu attends ?"
+   ]
+  },
+  {
+   "id": "sc5",
+   "type": "sc",
+   "title": "L'annulation",
+   "text": "L'autre annule le deuxième rendez-vous une heure avant, avec une bonne raison.",
+   "questions": [
+    "Ta première réaction ?",
+    "Qu'est-ce qui te rassurerait ?"
+   ]
+  },
+  {
+   "id": "sc6",
+   "type": "sc",
+   "title": "La photo",
+   "text": "Un ami te demande : « Montre-moi à quoi ça ressemble ! »",
+   "questions": [
+    "Tu montres une photo ?",
+    "Tu en parles déjà à tes amis ?"
+   ]
+  },
+  {
+   "id": "sc7",
+   "type": "sc",
+   "title": "Le goût bizarre",
+   "text": "L'autre adore un plat que tu détestes, et veut absolument te le faire goûter.",
+   "questions": [
+    "Tu goûtes ?",
+    "Jusqu'où tu fais un effort pour faire plaisir ?"
+   ]
+  },
+  {
+   "id": "sc8",
+   "type": "sc",
+   "title": "Le retard",
+   "text": "L'autre arrive avec 30 minutes de retard, sans prévenir.",
+   "questions": [
+    "Tu le dis ou tu laisses passer ?",
+    "La ponctualité, c'est important pour toi ?"
+   ]
+  },
+  {
+   "id": "sc9",
+   "type": "sc",
+   "title": "Les amis",
+   "text": "Tu rencontres les amis de l'autre pour la première fois. L'un d'eux fait une blague qui te met mal à l'aise.",
+   "questions": [
+    "Tu réagis ?",
+    "Tu en parles après ?"
+   ]
+  },
+  {
+   "id": "sc10",
+   "type": "sc",
+   "title": "La mauvaise journée",
+   "text": "L'autre t'appelle après une très mauvaise journée.",
+   "questions": [
+    "Tu écoutes, tu conseilles, ou tu changes les idées ?",
+    "Qu'est-ce que tu aimerais, toi, dans ce cas ?"
+   ]
+  },
+  {
+   "id": "sc11",
+   "type": "sc",
+   "title": "Le téléphone",
+   "text": "Pendant votre soirée, l'autre répond à ses messages plusieurs fois.",
+   "questions": [
+    "Ça te dérange ?",
+    "Comment tu le dirais ?"
+   ]
+  },
+  {
+   "id": "sc12",
+   "type": "sc",
+   "title": "Le désaccord",
+   "text": "Vous n'êtes pas d'accord sur un sujet d'actualité, et le ton monte un peu.",
+   "questions": [
+    "Tu défends ton avis jusqu'au bout, ou tu laisses tomber ?",
+    "Un désaccord, ça te fait peur au début d'une relation ?"
+   ]
+  },
+  {
+   "id": "sc13",
+   "type": "sc",
+   "title": "Le week-end",
+   "text": "L'autre te propose déjà un week-end ensemble.",
+   "questions": [
+    "Trop tôt ou bonne idée ?",
+    "De quoi aurais-tu besoin pour te sentir à l'aise ?"
+   ]
+  },
+  {
+   "id": "sc14",
+   "type": "sc",
+   "title": "L'ex",
+   "text": "Au détour d'une conversation, l'autre parle de son ex avec beaucoup d'émotion.",
+   "questions": [
+    "Qu'est-ce que tu ressens ?",
+    "Parler des ex, oui ou non ?"
+   ]
+  },
+  {
+   "id": "sc15",
+   "type": "sc",
+   "title": "La surprise",
+   "text": "Tu reçois un petit cadeau inattendu, juste parce que l'autre a pensé à toi.",
+   "questions": [
+    "Comment tu réagis ?",
+    "Les petites attentions, ça compte pour toi ?"
+   ]
+  },
+  {
+   "id": "sc16",
+   "type": "sc",
+   "title": "Les réseaux",
+   "text": "Une connaissance commune vous voit ensemble et poste une photo.",
+   "questions": [
+    "Tu es d'accord pour qu'on vous voie en ligne ?",
+    "À partir de quand on « officialise » ?"
+   ]
+  },
+  {
+   "id": "sc17",
+   "type": "sc",
+   "title": "La famille",
+   "text": "L'autre te propose de rencontrer ses parents dimanche.",
+   "questions": [
+    "Trop tôt ?",
+    "Qu'est-ce qui te ferait dire oui ?"
+   ]
+  },
+  {
+   "id": "sc18",
+   "type": "sc",
+   "title": "L'exclusivité",
+   "text": "Personne n'a encore dit « on est ensemble ».",
+   "questions": [
+    "Tu poses la question, ou tu attends ?",
+    "C'est important pour toi de mettre des mots ?"
+   ]
+  },
+  {
+   "id": "sc19",
+   "type": "sc",
+   "title": "L'argent",
+   "text": "L'autre propose un voyage qui dépasse ton budget.",
+   "questions": [
+    "Tu le dis franchement ?",
+    "Comment vous trouvez une solution ?"
+   ]
+  },
+  {
+   "id": "sc20",
+   "type": "sc",
+   "title": "La jalousie",
+   "text": "L'autre reçoit beaucoup de messages d'une personne que tu ne connais pas.",
+   "questions": [
+    "Tu demandes, ou tu fais confiance ?",
+    "Où est la limite pour toi ?"
+   ]
+  },
+  {
+   "id": "sc21",
+   "type": "sc",
+   "title": "Le besoin d'espace",
+   "text": "L'autre te dit avoir besoin d'un week-end sans nouvelles.",
+   "questions": [
+    "Comment tu le vis ?",
+    "Toi aussi, tu as parfois besoin de ça ?"
+   ]
+  },
+  {
+   "id": "sc22",
+   "type": "sc",
+   "title": "La dispute",
+   "text": "Première vraie dispute : chacun rentre chez soi, en colère.",
+   "questions": [
+    "Qui fait le premier pas ?",
+    "Comment tu aimerais que ça se règle ?"
+   ]
+  },
+  {
+   "id": "sc23",
+   "type": "sc",
+   "title": "Le déménagement",
+   "text": "Une belle opportunité de travail t'oblige à partir dans une autre ville dans six mois.",
+   "questions": [
+    "Tu en parles quand ?",
+    "Est-ce que ça change tout pour toi ?"
+   ]
+  },
+  {
+   "id": "sc24",
+   "type": "sc",
+   "title": "Le secret",
+   "text": "L'autre te confie quelque chose de difficile sur son passé.",
+   "questions": [
+    "Comment tu réagis ?",
+    "Qu'est-ce que tu as besoin d'entendre, toi, quand tu te confies ?"
+   ]
+  },
+  {
+   "id": "sc25",
+   "type": "sc",
+   "title": "Les enfants des autres",
+   "text": "Vous gardez ensemble le neveu ou la nièce de l'un de vous pour l'après-midi.",
+   "questions": [
+    "Tu es à l'aise ?",
+    "Qu'est-ce que ça te donne envie, ou pas ?"
+   ]
+  },
+  {
+   "id": "sc26",
+   "type": "sc",
+   "title": "Les habitudes",
+   "text": "Tu dors chez l'autre et tu découvres son rythme : réveil très tôt, rangement très strict, ou au contraire grand désordre.",
+   "questions": [
+    "Qu'est-ce qui te gênerait le plus ?",
+    "Tu t'adaptes ou tu le dis ?"
+   ]
+  },
+  {
+   "id": "sc27",
+   "type": "sc",
+   "title": "La maladie",
+   "text": "L'autre tombe malade, au lit pour trois jours.",
+   "questions": [
+    "Tu passes, tu écris, ou tu laisses tranquille ?",
+    "Et toi, quand tu es malade, tu veux qu'on soit là ?"
+   ]
+  },
+  {
+   "id": "sc28",
+   "type": "sc",
+   "title": "Le grand projet",
+   "text": "L'autre te parle d'un rêve un peu fou : tout quitter pour ouvrir un commerce, ou partir un an à l'étranger.",
+   "questions": [
+    "Tu l'encourages ou tu t'inquiètes ?",
+    "Et toi, tu as un rêve comme ça ?"
+   ]
+  },
+  {
+   "id": "sc29",
+   "type": "sc",
+   "title": "Les valeurs",
+   "text": "Vous découvrez une vraie différence sur un sujet important pour vous : la foi, les enfants, l'argent ou le lieu de vie.",
+   "questions": [
+    "Est-ce que ça te fait peur ?",
+    "Comment on avance avec une différence pareille ?"
+   ]
+  },
+  {
+   "id": "sc30",
+   "type": "sc",
+   "title": "Dans un an",
+   "text": "Imaginez-vous dans un an, jour pour jour.",
+   "questions": [
+    "Où êtes-vous, qu'est-ce que vous faites ?",
+    "Qu'est-ce que tu espères le plus pour nous deux ?"
+   ]
+  }
+ ],
+ "ideas": [
+  {
+   "title": "Pique-nique dans un parc",
+   "trigger": [
+    "Campagne",
+    "Été",
+    "Plage"
+   ],
+   "modest": true
+  },
+  {
+   "title": "Balade au lever ou au coucher du soleil",
+   "trigger": [
+    "Lever de soleil",
+    "Coucher de soleil"
+   ],
+   "modest": true
+  },
+  {
+   "title": "Randonnée d'une demi-journée",
+   "trigger": [
+    "Montagne"
+   ],
+   "modest": true
+  },
+  {
+   "title": "Musée ou exposition",
+   "trigger": [
+    "Musée"
+   ],
+   "modest": true
+  },
+  {
+   "title": "Cours de cuisine à deux",
+   "trigger": [
+    "Cuisiner"
+   ],
+   "modest": true
+  },
+  {
+   "title": "Marché du dimanche matin et petit-déjeuner",
+   "trigger": [
+    "Lève-tôt"
+   ],
+   "modest": true
+  },
+  {
+   "title": "Librairie, puis chacun choisit un livre pour l'autre",
+   "trigger": [
+    "Livre"
+   ],
+   "modest": true
+  },
+  {
+   "title": "Cinéma, puis on débriefe le film autour d'un dessert",
+   "trigger": [
+    "Film"
+   ],
+   "modest": true
+  },
+  {
+   "title": "Salon de thé ou café cosy",
+   "trigger": [
+    "Thé",
+    "Café"
+   ],
+   "modest": true
+  },
+  {
+   "title": "Bowling, mini-golf ou escape game",
+   "trigger": [
+    "Sortie entre amis"
+   ],
+   "modest": true
+  },
+  {
+   "title": "Patinoire",
+   "trigger": [
+    "Hiver"
+   ],
+   "modest": true
+  },
+  {
+   "title": "Une matinée de bénévolat ensemble",
+   "trigger": [],
+   "modest": true
+  },
+  {
+   "title": "Concert",
+   "trigger": [
+    "Musique à fond"
+   ],
+   "modest": false
+  },
+  {
+   "title": "Soirée série avec plats à emporter",
+   "trigger": [
+    "Série",
+    "Commander"
+   ],
+   "modest": false
+  },
+  {
+   "title": "Dîner surprise organisé par l'un des deux",
+   "trigger": [
+    "Surprise"
+   ],
+   "modest": false
+  },
+  {
+   "title": "Escapade d'une journée dans une ville proche",
+   "trigger": [
+    "Road trip"
+   ],
+   "modest": false
+  }
+ ]
+}

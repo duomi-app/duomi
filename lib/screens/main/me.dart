@@ -6,6 +6,7 @@ import '../../state/app_state.dart';
 import '../../theme.dart';
 import '../../widgets/common.dart';
 import '../onboarding/questionnaire.dart';
+import '../game/game.dart';
 import '../safety.dart';
 
 class MeScreen extends StatelessWidget {
@@ -50,6 +51,7 @@ class MeScreen extends StatelessWidget {
               Text(s.myName, style: t.headlineMedium),
               Text('En couple avec ${s.partnerName}', style: const TextStyle(color: DuomiColors.inkSoft, fontWeight: FontWeight.w700)),
               const SizedBox(height: 20),
+              tile('🃏', 'Le premier mois', subtitle: 'Le jeu des nouveaux couples (aperçu)', onTap: () => openGame(context)),
               tile('🔒', 'Mon journal privé', subtitle: s.agreeForMe('Visible par toi seul, jamais partagé'),
                   onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const JournalGate()))),
               tile('⏱️', 'Format 10 minutes', subtitle: 'Ajoute la question bonus chaque jour',

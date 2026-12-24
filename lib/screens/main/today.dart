@@ -78,7 +78,7 @@ class TodayScreen extends StatelessWidget {
                       const Text('🎉', style: TextStyle(fontSize: 30)),
                       const SizedBox(width: 14),
                       Expanded(
-                        child: Text('Votre profil de couple est prêt ! Touchez pour le découvrir.',
+                        child: Text('Votre profil de couple est prêt ! Touchez pour le découvrir.',
                             style: t.titleMedium?.copyWith(fontWeight: FontWeight.w800)),
                       ),
                     ],
@@ -120,7 +120,7 @@ class TodayScreen extends StatelessWidget {
               const SizedBox(height: 6),
               Text(
                 s.agreeForMe('Bravo, tu as fait ton moment Duomi. Revenez demain pour la suite. '
-                    "Envie d'aller plus loin ? Jetez un œil à l'onglet Défis."),
+                    "Envie d'aller plus loin ? Jetez un œil à l'onglet Défis."),
               ),
             ],
           ),
@@ -207,10 +207,10 @@ class _InviteBanner extends StatelessWidget {
             Text("💌 ${s.partnerName} n'a pas encore rejoint Duomi",
                 style: Theme.of(context).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w800)),
             const SizedBox(height: 6),
-            Text('Votre code : ${s.inviteCode}',
+            Text('Votre code : ${s.inviteCode}',
                 style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w900, letterSpacing: 2, color: DuomiColors.terracottaDark)),
             const SizedBox(height: 4),
-            Text(s.agreeForMe('Tu peux déjà répondre : tes réponses attendront ${s.partnerName} bien au chaud.'),
+            Text(s.agreeForMe('Tu peux déjà répondre : tes réponses attendront ${s.partnerName} bien au chaud.'),
                 style: const TextStyle(color: DuomiColors.inkSoft)),
             const SizedBox(height: 8),
             OutlinedButton.icon(

@@ -5,11 +5,12 @@ import 'package:flutter/services.dart' show rootBundle;
 /// Tout le contenu éditorial de Duomi, chargé depuis assets/content/*.json.
 /// Ces fichiers sont générés depuis les documents de programme par tool/build_content.py.
 class Content {
-  Content({required this.elan, required this.entretien, required this.questionnaire});
+  Content({required this.elan, required this.entretien, required this.questionnaire, required this.game});
 
   final Program elan;
   final EntretienBank entretien;
   final Questionnaire questionnaire;
+  final GameContent game;
 
   static Future<Content> load() async {
     Future<Map<String, dynamic>> read(String name) async =>
@@ -18,6 +19,7 @@ class Content {
       elan: Program.fromJson(await read('program_elan.json')),
       entretien: EntretienBank.fromJson(await read('entretien.json')),
       questionnaire: Questionnaire.fromJson(await read('questionnaire.json')),
+      game: GameContent.fromJson(await read('premier_mois.json')),
     );
   }
 }
@@ -239,5 +241,72 @@ class Questionnaire {
           for (final s in j['safety'])
             SafetyQuestion(id: s['id'], text: s['text'], level: s['level'], condition: s['condition']),
         ],
+      );
+}
+
+// ---------------------------------------------------------------- Jeu « Le premier mois »
+
+/// Une carte du jeu : question (q), ceci ou cela (cc), devine (dv) ou mise en situation (sc).
+class GameCard {
+  GameCard({required this.id, required this.type, required this.text, this.options = const [], this.title, this.questions = const []});
+  final String id;
+  final String type;
+  final String text;
+  final List<String> options;
+  final String? title;
+  final List<String> questions;
+
+  factory GameCard.fromJson(Map<String, dynamic> j) => GameCard(
+        id: j['id'],
+        type: j['type'],
+        text: j['text'],
+        options: List<String>.from(j['options'] ?? []),
+        title: j['title'],
+        questions: List<String>.from(j['questions'] ?? []),
+      );
+}
+
+class GameDeck {
+  GameDeck({required this.id, required this.emoji, required this.title, required this.fromDay, required this.cards});
+  final String id;
+  final String emoji;
+  final String title;
+  final int fromDay;
+  final List<GameCard> cards;
+
+  factory GameDeck.fromJson(Map<String, dynamic> j) => GameDeck(
+        id: j['id'],
+        emoji: j['emoji'],
+        title: j['title'],
+        fromDay: j['fromDay'],
+        cards: [for (final c in j['cards']) GameCard.fromJson(c)],
+      );
+}
+
+class DateIdea {
+  DateIdea({required this.title, required this.trigger, required this.modest});
+  final String title;
+  final List<String> trigger;
+  final bool modest; // proposée aussi en mode Pudeur
+  factory DateIdea.fromJson(Map<String, dynamic> j) =>
+      DateIdea(title: j['title'], trigger: List<String>.from(j['trigger']), modest: j['modest']);
+}
+
+class GameContent {
+  GameContent({required this.levels, required this.faith, required this.intimate, required this.scenarios, required this.ideas});
+  final List<GameDeck> levels;
+  final GameDeck faith;
+  final GameDeck intimate;
+  final List<GameCard> scenarios;
+  final List<DateIdea> ideas;
+
+  List<GameDeck> get allDecks => [...levels, faith, intimate];
+
+  factory GameContent.fromJson(Map<String, dynamic> j) => GameContent(
+        levels: [for (final d in j['levels']) GameDeck.fromJson(d)],
+        faith: GameDeck.fromJson(j['faith']),
+        intimate: GameDeck.fromJson(j['intimate']),
+        scenarios: [for (final c in j['scenarios']) GameCard.fromJson(c)],
+        ideas: [for (final i in j['ideas']) DateIdea.fromJson(i)],
       );
 }

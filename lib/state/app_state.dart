@@ -107,6 +107,11 @@ class AppState extends ChangeNotifier {
   String? journalPin;
   bool format10 = false;
 
+  // Jeu « Le premier mois » (les réponses passent par [answers], avec des clés « pm/… »)
+  String? gameStart; // aaaa-mm-jj : premier jour du jeu
+  String? gameFaith; // aucune | culturelle | importante | centrale | nsp — reste sur le téléphone
+  bool gamePudeur = false;
+
   // ------------------------------------------------------------ dates
 
   DateTime get today {
@@ -170,6 +175,9 @@ class AppState extends ChangeNotifier {
     journal = [for (final e in (j['journal'] ?? [])) Map<String, String>.from(e)];
     journalPin = j['journalPin'];
     format10 = j['format10'] ?? false;
+    gameStart = j['gameStart'];
+    gameFaith = j['gameFaith'];
+    gamePudeur = j['gamePudeur'] ?? false;
   }
 
   Future<void> _save() async {
@@ -206,6 +214,9 @@ class AppState extends ChangeNotifier {
       'journal': journal,
       'journalPin': journalPin,
       'format10': format10,
+      'gameStart': gameStart,
+      'gameFaith': gameFaith,
+      'gamePudeur': gamePudeur,
     };
     await _prefs?.setString(_storageKey, jsonEncode(j));
   }
@@ -263,7 +274,11 @@ class AppState extends ChangeNotifier {
     if (demoMode && answers[key]!.partner == null) {
       Timer(const Duration(seconds: 3), () {
         update((s) {
-          answers[key]!.partner = _demoReplies[key.hashCode.abs() % _demoReplies.length];
+          answers[key]!.partner = key.endsWith('/v')
+              ? (key.hashCode.isEven ? 'A' : 'B')
+              : key.startsWith('pm/meta/')
+                  ? (key.endsWith('pudeur') ? 'non' : 'oui')
+                  : _demoReplies[key.hashCode.abs() % _demoReplies.length];
         });
       });
     }
@@ -376,6 +391,14 @@ class AppState extends ChangeNotifier {
     recentEvent = 'aucun';
     myPriorityText = '';
     sharePriority = false;
+    gameStart = null;
+    gameFaith = null;
+    gamePudeur = false;
     notifyListeners();
   }
+}
+
+/// Jour du jeu « Le premier mois » (1 à 30, ou plus une fois le mois fini).
+extension GameDay on AppState {
+  int get gameDay => gameStart == null ? 1 : today.difference(parseDate(gameStart!)).inDays + 1;
 }

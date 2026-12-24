@@ -13,7 +13,7 @@ import 'answer.dart';
 List<Widget> usSections(BuildContext context) {
   final s = context.watch<AppState>();
   final c = context.read<Content>();
-  final past = s.answers.entries.where((e) => e.value.bothAnswered).toList();
+  final past = s.answers.entries.where((e) => e.value.bothAnswered && !e.key.startsWith('pm/')).toList();
   final r = s.myQuestionnaire.isEmpty ? null : resultFor(c, s);
   final days = [for (var i = 13; i >= 0; i--) s.today.subtract(Duration(days: i))];
   final thermo = s.thermometer.entries.where((e) => e.value.mine != null && e.value.partner != null).toList()
@@ -118,7 +118,7 @@ class AnswersScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final s = context.watch<AppState>();
-    final past = s.answers.entries.where((e) => e.value.bothAnswered).toList()
+    final past = s.answers.entries.where((e) => e.value.bothAnswered && !e.key.startsWith('pm/')).toList()
       ..sort((a, b) => (b.value.at ?? '').compareTo(a.value.at ?? ''));
     return Scaffold(
       appBar: AppBar(title: const Text('Nos réponses')),

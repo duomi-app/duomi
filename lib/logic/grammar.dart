@@ -37,6 +37,13 @@ const _readerWords = {
   'spécial': 'spéciale',
   'fier': 'fière',
   'touché': 'touchée',
+  'marqué': 'marquée',
+  'stressé': 'stressée',
+  'contrarié': 'contrariée',
+  'élevé': 'élevée',
+  'dépensier': 'dépensière',
+  'fâché': 'fâchée',
+  'aidé': 'aidée',
 };
 
 final _partnerPhrases = <RegExp, String>{
